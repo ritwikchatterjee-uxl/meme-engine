@@ -1,0 +1,330 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+  .mos { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .mos h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+  .mos h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
+  .mos .lede { color: var(--color-fg-muted); margin: 6px 0 0; max-width: 70ch; }
+  .mos .sub { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 2px 0 0; }
+  .mos .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: var(--cds-gap-md); }
+  .mos .card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+  .mos .tile .label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); text-transform: uppercase; letter-spacing: .04em; }
+  .mos .tile .big { font-family: var(--font-anthropic-serif); font-size: 2.2rem; line-height: 1.1; margin-top: 6px; font-variant-numeric: tabular-nums; }
+  .mos .tile .note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: 4px; }
+  .mos section { display: flex; flex-direction: column; gap: var(--cds-gap-md); }
+  .mos .row2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--cds-gap-md); }
+  .mos .chart { position: relative; min-height: 220px; }
+  .mos .chart svg { display: block; width: 100%; }
+  .mos .chart text { fill: var(--cds-text-secondary); font-size: 11px; }
+  .mos .empty { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); padding: var(--cds-pad-md) 0; }
+  .mos .tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 6px 8px; font-size: var(--cds-font-size-caption); white-space: nowrap; }
+  .mos .days { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: var(--cds-gap-sm); }
+  .mos .day { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md); display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+  .mos .day.today { border-color: var(--color-fg-muted); }
+  .mos .day-head { display: flex; justify-content: space-between; align-items: baseline; font-weight: var(--cds-font-weight-medium); }
+  .mos .day-head span { color: var(--color-fg-muted); font-weight: 400; font-size: var(--cds-font-size-caption); }
+  .mos .slot { display: grid; grid-template-columns: 44px 1fr; gap: 8px; font-size: var(--cds-font-size-caption); align-items: start; }
+  .mos .slot time { font-variant-numeric: tabular-nums; color: var(--color-fg-muted); padding-top: 1px; }
+  .mos .slot .hook { overflow-wrap: anywhere; }
+  .mos .slot .meta { color: var(--color-fg-muted); }
+  .mos .pill { display: inline-block; border-radius: 999px; padding: 0 7px; font-size: 11px; border: 1px solid currentColor; margin-right: 4px; }
+  .mos .pill.Posted { color: var(--color-ok); }
+  .mos .pill.Scheduled { color: var(--color-fg-muted); }
+  .mos .pill.Failed { color: var(--color-bad); }
+  .mos .tablewrap { overflow-x: auto; }
+  .mos table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .mos th, .mos td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .mos td.num, .mos th.num { text-align: right; }
+  .mos th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
+  .mos a { color: inherit; }
+  .mos .filters { display: flex; gap: var(--cds-gap-sm); flex-wrap: wrap; align-items: center; }
+  .mos details summary { cursor: pointer; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+</style>
+
+<div class="mos" data-read lang="en">
+  <header id="top">
+    <h1>Margin of Suffering HQ</h1>
+    <p class="lede"><span data-draw="takeaway" class="dash-skeleton"></span></p>
+  </header>
+
+  <div class="tiles" id="tiles">
+    <div class="card tile" id="tile-followers">
+      <div class="label">Followers</div>
+      <div class="big dash-skeleton" data-draw="followers" data-source="growth" data-field="followers"></div>
+      <div class="note" data-draw="followers-note"></div>
+    </div>
+    <div class="card tile" id="tile-live">
+      <div class="label">Posts live</div>
+      <div class="big dash-skeleton" data-draw="live" data-source="counts" data-field="posted" data-row="0"></div>
+      <div class="note">Published to @margin.of.suffering</div>
+    </div>
+    <div class="card tile" id="tile-queued">
+      <div class="label">Scheduled</div>
+      <div class="big dash-skeleton" data-draw="queued" data-source="counts" data-field="scheduled" data-row="0"></div>
+      <div class="note">Queue runs until <span data-draw="queue-end" data-source="counts" data-field="last_date" data-row="0">—</span></div>
+    </div>
+    <div class="card tile" id="tile-reach">
+      <div class="label">Total reach</div>
+      <div class="big dash-skeleton" data-draw="reach" data-source="totals" data-field="reach" data-row="0"></div>
+      <div class="note">Accounts reached, all posts to date</div>
+    </div>
+  </div>
+
+  <section id="calendar">
+    <div>
+      <h2>Post calendar</h2>
+      <p class="sub">Times are IST. The publisher posts within about an hour of each slot.</p>
+    </div>
+    <div class="filters">
+      <select class="dash-select" id="status-filter" aria-label="Show posts">
+        <option value="">All posts</option>
+        <option value="Scheduled">Scheduled only</option>
+        <option value="Posted">Posted only</option>
+        <option value="Failed">Failed only</option>
+      </select>
+    </div>
+    <div class="days" data-draw="days" data-source="calendar"></div>
+  </section>
+
+  <div class="row2">
+    <section class="card" id="growth">
+      <div>
+        <h2>Follower growth</h2>
+        <p class="sub">Daily snapshot from the insights job</p>
+      </div>
+      <div class="chart" data-draw="growth-chart" data-source="growth"></div>
+    </section>
+    <section class="card" id="mix">
+      <div>
+        <h2>Content mix</h2>
+        <p class="sub">Posts by pillar, posted and scheduled</p>
+      </div>
+      <div class="chart" data-draw="mix-chart" data-source="pillar_mix"></div>
+    </section>
+  </div>
+
+  <section id="performance">
+    <div>
+      <h2>Post performance</h2>
+      <p class="sub">Shares and saves per reach is the main quality signal the weekly review uses. Instagram can take up to 48 hours to report a post's numbers.</p>
+    </div>
+    <div class="tablewrap card">
+      <table data-source="performance" data-row-key="post_id">
+        <thead><tr>
+          <th data-field="post_id">Post</th>
+          <th data-field="posted_ist">Posted (IST)</th>
+          <th data-field="pillar">Pillar</th>
+          <th data-field="format">Format</th>
+          <th class="num" data-field="reach">Reach</th>
+          <th class="num" data-field="likes">Likes</th>
+          <th class="num" data-field="comments">Comments</th>
+          <th class="num" data-field="saved">Saves</th>
+          <th class="num" data-field="shares">Shares</th>
+          <th class="num" data-field="follows">Follows</th>
+        </tr></thead>
+        <tbody data-draw="perf-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details id="notes">
+    <summary>How these numbers are made</summary>
+    <p class="sub">The data comes from the meme-engine repo. The publisher records each post it makes, a daily job pulls Instagram insights, and Claude refreshes this page's files when you ask. Reach counts unique accounts that saw a post. Follows counts people who followed the page from that post.</p>
+  </details>
+</div>
+
+<script>
+  const num = (v) => { const n = +v; return Number.isFinite(n) ? n : 0; };
+  const fmt = d3.format(',');
+  const parseDay = d3.utcParse('%Y-%m-%d');
+  const dayFmt = d3.utcFormat('%a %d %b');
+  const shortDay = d3.utcFormat('%d %b');
+  window.mos = { num, fmt, parseDay, dayFmt, shortDay };
+
+  dash.calc('counts', {
+    inputs: ['calendar'],
+    title: 'Post counts',
+    description: 'Posts by status, and the last scheduled date',
+    fn: (calendar) => {
+      const sched = calendar.filter((r) => r.status === 'Scheduled');
+      return [{
+        posted: calendar.filter((r) => r.status === 'Posted').length,
+        scheduled: sched.length,
+        failed: calendar.filter((r) => r.status === 'Failed').length,
+        last_date: sched.length ? d3.max(sched, (r) => r.date) : '',
+      }];
+    },
+  });
+
+  dash.calc('totals', {
+    inputs: ['performance'],
+    title: 'Performance totals',
+    description: 'Sum of each metric across all posted posts',
+    fn: (performance) => [{
+      reach: d3.sum(performance, (r) => +r.reach || 0),
+      likes: d3.sum(performance, (r) => +r.likes || 0),
+      saved: d3.sum(performance, (r) => +r.saved || 0),
+      shares: d3.sum(performance, (r) => +r.shares || 0),
+    }],
+  });
+
+  dash.calc('pillar_mix', {
+    inputs: ['calendar'],
+    title: 'Posts by pillar',
+    description: 'Count of posted and scheduled posts per content pillar',
+    fn: (calendar) => d3.rollups(calendar.filter((r) => r.status !== 'Failed'), (v) => v.length, (r) => r.pillar)
+      .map(([pillar, posts]) => ({ pillar, posts }))
+      .sort((a, b) => b.posts - a.posts),
+  });
+</script>
+
+<script>
+  const { num, fmt, parseDay, dayFmt, shortDay } = window.mos;
+  const setText = (el, s) => { el.textContent = s; el.classList.remove('dash-skeleton'); };
+
+  dash.draw('takeaway', (el) => {
+    const c = dash.data('counts'), g = dash.data('growth');
+    if (c.status !== 'ok' || !c.data.length) { el.textContent = c.status === 'loading' ? '' : '—'; return; }
+    const k = c.data[0];
+    const last = g.status === 'ok' && g.data.length ? num(g.data[g.data.length - 1].followers) : null;
+    const end = k.last_date ? dayFmt(parseDay(k.last_date)) : 'nothing';
+    let s = `${k.posted} posts live and ${k.scheduled} queued through ${end}`;
+    if (last !== null) s += `, with ${fmt(last)} follower${last === 1 ? '' : 's'} so far`;
+    if (k.failed) s += `. ${k.failed} failed post${k.failed === 1 ? ' needs' : 's need'} attention`;
+    setText(el, s + '.');
+  });
+
+  dash.draw('followers', (el) => {
+    const g = dash.data('growth');
+    if (g.status !== 'ok') { if (g.status !== 'loading') setText(el, '—'); return; }
+    setText(el, g.data.length ? fmt(num(g.data[g.data.length - 1].followers)) : '0');
+  });
+  dash.draw('followers-note', (el) => {
+    const g = dash.data('growth');
+    if (g.status !== 'ok' || g.data.length < 2) { el.textContent = g.status === 'ok' ? 'First snapshot; change shows from day 2' : ''; return; }
+    const a = g.data[g.data.length - 2], b = g.data[g.data.length - 1];
+    const d = num(b.followers) - num(a.followers);
+    el.textContent = `${d >= 0 ? '+' : ''}${fmt(d)} since ${shortDay(parseDay(a.date))}`;
+    el.style.color = d > 0 ? 'var(--color-ok)' : d < 0 ? 'var(--color-bad)' : '';
+  });
+
+  const countDraw = (field) => (el) => {
+    const c = dash.data('counts');
+    if (c.status !== 'ok' || !c.data.length) { if (c.status !== 'loading') setText(el, '—'); return; }
+    setText(el, fmt(c.data[0][field]));
+  };
+  dash.draw('live', countDraw('posted'));
+  dash.draw('queued', countDraw('scheduled'));
+  dash.draw('queue-end', (el) => {
+    const c = dash.data('counts');
+    el.textContent = c.status === 'ok' && c.data.length && c.data[0].last_date ? dayFmt(parseDay(c.data[0].last_date)) : '—';
+  });
+  dash.draw('reach', (el) => {
+    const t = dash.data('totals');
+    if (t.status !== 'ok' || !t.data.length) { if (t.status !== 'loading') setText(el, '—'); return; }
+    setText(el, fmt(t.data[0].reach));
+  });
+
+  // status filter (control lives in HTML; it only listens)
+  for (const sel of document.querySelectorAll('#status-filter')) {
+    sel.addEventListener('change', () => { window.mosStatus = sel.value; dash.draw('days'); });
+  }
+
+  dash.draw('days', (el) => {
+    const cal = dash.data('calendar');
+    el.replaceChildren();
+    if (cal.status === 'error') { const p = document.createElement('p'); p.className = 'empty'; p.textContent = 'The calendar file could not be loaded.'; el.append(p); return; }
+    if (cal.status !== 'ok') { el.textContent = '—'; return; }
+    const want = window.mosStatus || '';
+    const rows = cal.data.filter((r) => !want || r.status === want);
+    if (!rows.length) { const p = document.createElement('p'); p.className = 'empty'; p.textContent = 'No posts match this filter.'; el.append(p); return; }
+    const today = d3.utcFormat('%Y-%m-%d')(new Date(Date.now() + 5.5 * 3600e3));
+    for (const [date, posts] of d3.groups(rows, (r) => r.date)) {
+      const card = document.createElement('div');
+      card.className = 'day' + (date === today ? ' today' : '');
+      const head = document.createElement('div'); head.className = 'day-head';
+      const t = document.createElement('div'); t.textContent = dayFmt(parseDay(date));
+      const n = document.createElement('span'); n.textContent = date === today ? `Today · ${posts.length}` : `${posts.length} post${posts.length === 1 ? '' : 's'}`;
+      head.append(t, n); card.append(head);
+      for (const r of posts) {
+        const slot = document.createElement('div'); slot.className = 'slot';
+        slot.dataset.source = 'calendar'; slot.dataset.field = 'hook'; slot.dataset.where = 'post_id=' + encodeURIComponent(r.post_id);
+        const tm = document.createElement('time'); tm.textContent = r.time_ist;
+        const body = document.createElement('div');
+        const hook = document.createElement('div'); hook.className = 'hook';
+        if (r.link && /^https:\/\//.test(r.link)) { const a = document.createElement('a'); a.href = r.link; a.target = '_blank'; a.rel = 'noopener'; a.textContent = r.hook; hook.append(a); }
+        else hook.textContent = r.hook;
+        const meta = document.createElement('div'); meta.className = 'meta';
+        const pill = document.createElement('span'); pill.className = 'pill ' + r.status; pill.textContent = r.status;
+        meta.append(pill, document.createTextNode(`${r.pillar} · ${r.format}${+r.slides > 1 ? ' · ' + r.slides + ' slides' : ''}`));
+        body.append(hook, meta); slot.append(tm, body); card.append(slot);
+      }
+      el.append(card);
+    }
+  });
+
+  dash.draw('growth-chart', (el) => {
+    const g = dash.data('growth');
+    el.replaceChildren();
+    if (g.status === 'error') { el.textContent = 'Follower data could not be loaded.'; return; }
+    if (g.status !== 'ok') { el.textContent = '—'; return; }
+    const data = g.data.map((r) => ({ d: parseDay(r.date), v: num(r.followers) })).filter((r) => r.d);
+    if (data.length < 2) {
+      const p = document.createElement('p'); p.className = 'empty';
+      p.textContent = data.length ? `One snapshot so far (${fmt(data[0].v)} followers on ${shortDay(data[0].d)}). The line appears after the second daily snapshot.` : 'No snapshots yet.';
+      el.append(p); return;
+    }
+    const W = el.clientWidth || 320, H = 220, m = { t: 12, r: 14, b: 26, l: 40 };
+    const x = d3.scaleUtc(d3.extent(data, (d) => d.d), [m.l, W - m.r]);
+    const y = d3.scaleLinear([0, d3.max(data, (d) => d.v) || 1], [H - m.b, m.t]).nice();
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Followers over time');
+    svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor(W / 90))).tickFormat(shortDay)).call((g) => g.select('.domain').style('stroke', 'var(--cds-chart-axis)'));
+    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(W - m.l - m.r))).call((g) => { g.select('.domain').remove(); g.selectAll('line').style('stroke', 'var(--cds-chart-grid)'); });
+    svg.append('path').datum(data).attr('fill', 'none').style('stroke', dash.colors[0]).attr('stroke-width', 2).attr('d', d3.line().x((d) => x(d.d)).y((d) => y(d.v)));
+    const last = data[data.length - 1];
+    svg.append('circle').attr('cx', x(last.d)).attr('cy', y(last.v)).attr('r', 4).style('fill', dash.colors[0]);
+    const tip = document.createElement('div'); tip.className = 'tip'; tip.hidden = true; el.append(tip);
+    svg.on('pointermove', (ev) => {
+      const [px] = d3.pointer(ev); const i = d3.bisector((d) => d.d).center(data, x.invert(px)); const d = data[i];
+      tip.hidden = false; tip.textContent = `${shortDay(d.d)}: ${fmt(d.v)} followers`;
+      tip.style.left = Math.min(x(d.d) / W * el.clientWidth, el.clientWidth - 140) + 'px'; tip.style.top = '0px';
+    }).on('pointerleave', () => { tip.hidden = true; });
+  });
+
+  dash.draw('mix-chart', (el) => {
+    const mx = dash.data('pillar_mix');
+    el.replaceChildren();
+    if (mx.status === 'error') { el.textContent = 'Content mix could not be worked out.'; return; }
+    if (mx.status !== 'ok' || !mx.data) { el.textContent = '—'; return; }
+    const data = mx.data;
+    const W = el.clientWidth || 320, rowH = 30, m = { t: 4, r: 36, b: 4, l: 130 };
+    const H = m.t + m.b + rowH * data.length;
+    const x = d3.scaleLinear([0, d3.max(data, (d) => d.posts) || 1], [m.l, W - m.r]);
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Number of posts by content pillar');
+    const g = svg.selectAll('g').data(data).join('g').attr('transform', (d, i) => `translate(0,${m.t + i * rowH})`);
+    g.append('text').attr('x', m.l - 8).attr('y', rowH / 2).attr('dy', '0.35em').attr('text-anchor', 'end').text((d) => d.pillar);
+    g.append('rect').attr('x', m.l).attr('y', 6).attr('height', rowH - 12).attr('width', (d) => Math.max(1, x(d.posts) - m.l)).style('fill', dash.colors[0]).attr('rx', 3);
+    g.append('text').attr('x', (d) => x(d.posts) + 6).attr('y', rowH / 2).attr('dy', '0.35em').text((d) => d.posts);
+  });
+
+  dash.draw('perf-rows', (tb) => {
+    const p = dash.data('performance');
+    tb.replaceChildren();
+    const msg = (s) => { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = 10; td.className = 'empty'; td.textContent = s; tr.append(td); tb.append(tr); };
+    if (p.status === 'error') return msg('Performance data could not be loaded.');
+    if (p.status !== 'ok') return;
+    if (!p.data.length) return msg('No posts have numbers yet.');
+    const rows = [...p.data].sort((a, b) => (b.posted_ist || '').localeCompare(a.posted_ist || ''));
+    for (const r of rows) {
+      const tr = document.createElement('tr');
+      for (const k of ['post_id', 'posted_ist', 'pillar', 'format', 'reach', 'likes', 'comments', 'saved', 'shares', 'follows']) {
+        const td = document.createElement('td');
+        const isNum = !['post_id', 'posted_ist', 'pillar', 'format'].includes(k);
+        if (isNum) { td.className = 'num'; td.textContent = r[k] === '' || r[k] == null ? '—' : fmt(num(r[k])); }
+        else td.textContent = r[k] ?? '';
+        tr.append(td);
+      }
+      tb.append(tr);
+    }
+  });
+</script>
