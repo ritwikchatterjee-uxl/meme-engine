@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-01-a",
+  "tags": {
+    "pillar": "exam-pain",
+    "format": "chart",
+    "lang": "english"
+  },
+  "scheduled_utc": "2026-12-01T07:30:00Z",
+  "slides": [
+    {
+      "template": "chart",
+      "title": "My confidence during CFA L1 prep",
+      "points": [
+        20,
+        55,
+        85,
+        90,
+        60,
+        40,
+        70,
+        30,
+        15,
+        50,
+        5
+      ],
+      "notes": [
+        {
+          "i": 3,
+          "text": "Finished Ethics. Easy."
+        },
+        {
+          "i": 7,
+          "text": "Opened FRA"
+        },
+        {
+          "i": 10,
+          "text": "Mock exam #1"
+        }
+      ],
+      "up": false,
+      "xlabel": "Months until exam ->"
+    }
+  ],
+  "caption": "The FRA arc is undefeated. Which topic broke you?",
+  "hashtags": [
+    "#cfa",
+    "#cfalevel1",
+    "#frm",
+    "#castudents",
+    "#financememes",
+    "#financestudents"
+  ]
+}

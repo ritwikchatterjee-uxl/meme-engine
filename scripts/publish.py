@@ -1,0 +1,152 @@
+"""Publish due posts from posts/queue to Instagram via the official Content Publishing API.
+
+Env: IG_ACCESS_TOKEN (long-lived), IG_USER_ID (optional; fetched from /me if absent).
+A post is due when scheduled_utc <= now. At most MAX_PER_RUN posts per run (protects against backlog floods).
+On success, the spec moves to posts/posted/ with media_id and posted_utc added.
+Image URLs are served from the public GitHub repo (raw.githubusercontent.com).
+
+Usage: python scripts/publish.py            # publish due posts
+       python scripts/publish.py --id X     # publish one post now (test)
+       python scripts/publish.py --dry-run
+"""
+import json, os, sys, time
+from datetime import datetime, timezone
+from pathlib import Path
+import requests
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from render import image_name  # noqa: E402  (same content-hashed filenames as the renderer)
+from lint import check as lint_check  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+CFG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+API = f"https://graph.instagram.com/{CFG['graph_version']}"
+MAX_PER_RUN = 1
+MIN_GAP_HOURS = 4      # never post twice within this window (stops a backlog flood)
+STALE_HOURS = 6        # posts this late are skipped; the weekly run reschedules them
+MAX_ATTEMPTS = 3       # after this many failures a post moves to posts/failed/
+
+
+def token():
+    t = os.environ.get("IG_ACCESS_TOKEN")
+    if not t:
+        sys.exit("IG_ACCESS_TOKEN not set")
+    return t
+
+
+def call(method, path, **params):
+    params["access_token"] = token()
+    r = requests.request(method, f"{API}/{path}", params=params if method == "GET" else None,
+                         data=params if method == "POST" else None, timeout=60)
+    if r.status_code >= 400:
+        # never echo the token
+        raise RuntimeError(f"{method} {path} -> {r.status_code}: {r.text[:500]}")
+    return r.json()
+
+
+def ig_user_id():
+    return os.environ.get("IG_USER_ID") or call("GET", "me", fields="user_id")["user_id"]
+
+
+def image_url(spec, n):
+    return f"https://raw.githubusercontent.com/{CFG['repo']}/{CFG['branch']}/posts/images/{image_name(spec, n)}"
+
+
+def last_posted():
+    times = []
+    for p in (ROOT / "posts" / "posted").glob("*.json"):
+        t = json.loads(p.read_text(encoding="utf-8")).get("posted_utc")
+        if t:
+            times.append(datetime.fromisoformat(t))
+    return max(times) if times else None
+
+
+def wait_ready(container_id):
+    for _ in range(10):
+        st = call("GET", container_id, fields="status_code")["status_code"]
+        if st == "FINISHED":
+            return
+        if st in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"container {container_id} status {st}")
+        time.sleep(15)
+    raise RuntimeError(f"container {container_id} not ready in time")
+
+
+def publish(spec, uid):
+    caption = spec["caption"].strip() + "\n\n" + " ".join(spec["hashtags"])
+    n = len(spec["slides"])
+    for i in range(1, n + 1):
+        if not (ROOT / "posts" / "images" / image_name(spec, i)).exists():
+            raise RuntimeError(f"missing image {image_name(spec, i)} (run render.py)")
+    if n == 1:
+        c = call("POST", f"{uid}/media", image_url=image_url(spec, 1), caption=caption)["id"]
+    else:
+        kids = []
+        for i in range(1, n + 1):
+            kid = call("POST", f"{uid}/media", image_url=image_url(spec, i), is_carousel_item="true")["id"]
+            wait_ready(kid)
+            kids.append(kid)
+        c = call("POST", f"{uid}/media", media_type="CAROUSEL", children=",".join(kids), caption=caption)["id"]
+    wait_ready(c)
+    return call("POST", f"{uid}/media_publish", creation_id=c)["id"]
+
+
+def main():
+    args = sys.argv[1:]
+    forced = args[args.index("--id") + 1] if "--id" in args else None
+    now = datetime.now(timezone.utc)
+    queue = []
+    for p in sorted((ROOT / "posts" / "queue").glob("*.json")):
+        spec = json.loads(p.read_text(encoding="utf-8"))
+        when = datetime.fromisoformat(spec["scheduled_utc"].replace("Z", "+00:00"))
+        if forced:
+            if spec["id"] == forced:
+                queue.append((p, spec))
+        elif when <= now:
+            if (now - when).total_seconds() > STALE_HOURS * 3600:
+                print("skip stale", spec["id"], "(weekly run will reschedule)")
+                continue
+            queue.append((p, spec))
+    queue.sort(key=lambda x: x[1]["scheduled_utc"])
+    if not queue:
+        print("nothing due")
+        return
+    last = last_posted()
+    if not forced and last and (now - last).total_seconds() < MIN_GAP_HOURS * 3600:
+        print(f"last post at {last.isoformat()}; waiting for {MIN_GAP_HOURS}h gap")
+        return
+    if "--dry-run" in args:
+        for _, s in queue:
+            print("would publish", s["id"])
+        return
+    uid = ig_user_id()
+    failures = 0
+    for p, spec in queue[:MAX_PER_RUN]:
+        errs = lint_check(spec)
+        try:
+            if errs:
+                raise RuntimeError("lint: " + "; ".join(errs))
+            mid = publish(spec, uid)
+            spec.pop("attempts", None)
+            spec.pop("last_error", None)
+            spec["media_id"] = mid
+            spec["posted_utc"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+            (ROOT / "posts" / "posted" / p.name).write_text(json.dumps(spec, indent=2, ensure_ascii=False), encoding="utf-8")
+            p.unlink()
+            print("published", spec["id"], mid)
+        except Exception as e:
+            failures += 1
+            spec["attempts"] = spec.get("attempts", 0) + 1
+            spec["last_error"] = str(e)[:500]
+            dest = p
+            if errs or spec["attempts"] >= MAX_ATTEMPTS:
+                (ROOT / "posts" / "failed").mkdir(exist_ok=True)
+                dest = ROOT / "posts" / "failed" / p.name
+                p.unlink()
+            dest.write_text(json.dumps(spec, indent=2, ensure_ascii=False), encoding="utf-8")
+            print("FAILED", spec["id"], e, "->", dest.parent.name)
+    sys.exit(1 if failures else 0)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,39 @@
+name: publish
+on:
+  schedule:
+    - cron: "30 * * * *"   # hourly; posts go out once their scheduled_utc has passed (Actions can lag 15-60 min)
+  workflow_dispatch:
+    inputs:
+      post_id: { description: "Publish this post id now (optional)", required: false }
+permissions: { contents: write }
+concurrency: { group: publish, cancel-in-progress: false }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pillow requests
+      - name: Render any missing images and push them (Meta needs the public URL to exist before publishing)
+        run: |
+          python scripts/render.py
+          git config user.name "meme-bot"; git config user.email "meme-bot@users.noreply.github.com"
+          git add posts/images
+          git diff --cached --quiet && exit 0
+          git commit -qm "render images"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q && exit 0; sleep 5; done; echo "push failed"; exit 1
+      - name: Publish
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          if [ -n "${{ github.event.inputs.post_id }}" ]; then python scripts/publish.py --id "${{ github.event.inputs.post_id }}"; else python scripts/publish.py; fi
+      - name: Record posted state
+        if: always()
+        run: |
+          git config user.name "meme-bot"; git config user.email "meme-bot@users.noreply.github.com"
+          git add -A posts
+          git diff --cached --quiet && exit 0
+          git commit -qm "published post(s)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q && exit 0; sleep 5; done; echo "push failed"; exit 1

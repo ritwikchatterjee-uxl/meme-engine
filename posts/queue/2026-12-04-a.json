@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-04-a",
+  "tags": {
+    "pillar": "market-humbling",
+    "format": "chart",
+    "lang": "hinglish"
+  },
+  "scheduled_utc": "2026-12-04T07:30:00Z",
+  "slides": [
+    {
+      "template": "chart",
+      "title": "Mera first F&O trade",
+      "points": [
+        50,
+        58,
+        70,
+        66,
+        40,
+        22,
+        10,
+        4
+      ],
+      "notes": [
+        {
+          "i": 2,
+          "text": "Bro I'm a genius"
+        },
+        {
+          "i": 5,
+          "text": "Thoda average karte hain"
+        },
+        {
+          "i": 7,
+          "text": "Long term hold"
+        }
+      ],
+      "up": false,
+      "xlabel": "Expiry day timeline ->"
+    }
+  ],
+  "caption": "SEBI study said 9 out of 10 lose money. Mujhe laga main 10th wala hoon.",
+  "hashtags": [
+    "#stockmarketindia",
+    "#dalalstreet",
+    "#financememes",
+    "#nifty50",
+    "#tradingmemes",
+    "#investing"
+  ]
+}

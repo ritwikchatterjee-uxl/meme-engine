@@ -1,0 +1,18 @@
+{
+  "handle": "yourhandle",
+  "brand_name": "Your Brand",
+  "repo": "ritwikchatterjee-uxl/meme-engine",
+  "branch": "main",
+  "graph_version": "v27.0",
+  "auto_approve": false,
+  "timezone_note": "All scheduled_utc values are UTC. IST = UTC+5:30.",
+  "theme": {
+    "bg": "#0B0F17",
+    "panel": "#131A26",
+    "text": "#E8EDF5",
+    "muted": "#8A96A8",
+    "green": "#22C55E",
+    "red": "#EF4444",
+    "accent": "#F5B700"
+  }
+}
