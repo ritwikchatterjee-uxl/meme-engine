@@ -224,6 +224,7 @@ RENDER_VERSION = 1  # bump when template code changes to force re-render
 
 def render_post(spec, force=False):
     paths = []
+    (ROOT / "posts" / "images").mkdir(parents=True, exist_ok=True)
     for n, slide in enumerate(spec["slides"], 1):
         out = ROOT / "posts" / "images" / image_name(spec, n)
         if out.exists() and not force:
