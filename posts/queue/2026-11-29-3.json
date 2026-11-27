@@ -2,43 +2,17 @@
   "id": "2026-11-29-3",
   "tags": {
     "pillar": "market-humbling",
-    "format": "chart",
-    "lang": "english"
+    "format": "tweet",
+    "lang": "hinglish"
   },
   "scheduled_utc": "2026-11-29T15:00:00Z",
   "slides": [
     {
-      "template": "chart",
-      "title": "My portfolio after I tell my friends I started investing",
-      "points": [
-        50,
-        62,
-        58,
-        45,
-        38,
-        30,
-        34,
-        18
-      ],
-      "up": false,
-      "notes": [
-        {
-          "i": 1,
-          "text": "Told the group chat"
-        },
-        {
-          "i": 4,
-          "text": "Bought the dip"
-        },
-        {
-          "i": 7,
-          "text": "Stopped telling friends"
-        }
-      ],
-      "xlabel": "Weeks since becoming 'an investor' ->"
+      "template": "tweet",
+      "text": "Mummy: beta paise kahan invest kiye?\n\nMe: long term ke liye rakhe hain\n\n(they were supposed to be a 2-day swing trade 3 years ago)"
     }
   ],
-  "caption": "Never announce your portfolio. The market is listening.",
+  "caption": "Long term investor by accident. Tag that one friend.",
   "hashtags": [
     "#stockmarketindia",
     "#dalalstreet",

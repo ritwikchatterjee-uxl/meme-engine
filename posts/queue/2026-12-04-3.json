@@ -1,23 +1,24 @@
 {
   "id": "2026-12-04-3",
   "tags": {
-    "pillar": "exam-pain",
-    "format": "tweet",
+    "pillar": "jargon-as-life",
+    "format": "quote",
     "lang": "english"
   },
   "scheduled_utc": "2026-12-04T15:00:00Z",
   "slides": [
     {
-      "template": "tweet",
-      "text": "CFA Level 3 candidates explaining to relatives that it's not a degree, it's a 'charter', and no, they still can't tell them which stock to buy"
+      "template": "quote",
+      "text": "'Ceteris paribus' is the biggest lie economics ever told me. Nothing in my life has ever been held constant.",
+      "source": "An economics graduate"
     }
   ],
-  "caption": "Relatives at every wedding season, explained.",
+  "caption": "Assume all other things equal. They never are.",
   "hashtags": [
-    "#cfa",
-    "#cfalevel3",
-    "#cfacharter",
+    "#economics",
+    "#economicsmemes",
     "#financememes",
-    "#weddingseason"
+    "#financestudents",
+    "#inflation"
   ]
 }
