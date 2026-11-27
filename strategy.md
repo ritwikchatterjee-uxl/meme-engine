@@ -24,7 +24,7 @@ The voice is a tired but witty finance student or analyst. It mixes English and 
 - Reels: later (phase 2), once static formats show what works.
 
 ## Cadence (set 2026-11-28 by the strategist; reviewed weekly)
-- **4 feed posts a day (28 a week).** At least 2 hours between posts; the publisher enforces this.
+- **4 feed posts a day (28 a week).** At least 1.5 hours between posts; the publisher enforces this.
 - Slots (IST to UTC): 12:30 = 07:00 (lunch scroll), 17:30 = 12:00 (commute), 20:30 = 15:00 (prime time), 22:30 = 17:00 (late-night student scroll).
 - At least 3 carousels a week, all in the 20:30 slot. Put the day's strongest post at 20:30 or 22:30.
 - Never post the same template twice in a row. Rotate pillars through the day.
