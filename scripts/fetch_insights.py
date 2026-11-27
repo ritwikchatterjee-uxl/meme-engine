@@ -9,7 +9,8 @@ import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 CFG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
-API = f"https://graph.instagram.com/{CFG['graph_version']}"
+API = f"{CFG['graph_host']}/{CFG['graph_version']}"
+IG_ID = os.environ.get("IG_USER_ID") or CFG["ig_user_id"]
 TOKEN = os.environ["IG_ACCESS_TOKEN"]
 METRICS = ["reach", "likes", "comments", "saved", "shares", "views", "total_interactions", "follows", "profile_visits"]
 
@@ -62,7 +63,7 @@ def main():
             w = csv.DictWriter(f, fieldnames=keys)
             w.writeheader()
             w.writerows(rows)
-    me = get("me", fields="followers_count,media_count,username")
+    me = get(IG_ID, fields="followers_count,media_count,username")
     acc = ROOT / "data" / "account.csv"
     new = not acc.exists()
     with open(acc, "a", newline="", encoding="utf-8") as f:

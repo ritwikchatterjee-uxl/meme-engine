@@ -1,6 +1,6 @@
 """Publish due posts from posts/queue to Instagram via the official Content Publishing API.
 
-Env: IG_ACCESS_TOKEN (long-lived), IG_USER_ID (optional; fetched from /me if absent).
+Env: IG_ACCESS_TOKEN (never-expiring system-user token), IG_USER_ID (falls back to config.json).
 A post is due when scheduled_utc <= now. At most MAX_PER_RUN posts per run (protects against backlog floods).
 On success, the spec moves to posts/posted/ with media_id and posted_utc added.
 Image URLs are served from the public GitHub repo (raw.githubusercontent.com).
@@ -20,7 +20,7 @@ from lint import check as lint_check  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CFG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
-API = f"https://graph.instagram.com/{CFG['graph_version']}"
+API = f"{CFG['graph_host']}/{CFG['graph_version']}"
 MAX_PER_RUN = 1
 MIN_GAP_HOURS = 4      # never post twice within this window (stops a backlog flood)
 STALE_HOURS = 6        # posts this late are skipped; the weekly run reschedules them
@@ -45,7 +45,8 @@ def call(method, path, **params):
 
 
 def ig_user_id():
-    return os.environ.get("IG_USER_ID") or call("GET", "me", fields="user_id")["user_id"]
+    # system-user token: /me is the system user, so the IG account id must be explicit
+    return os.environ.get("IG_USER_ID") or CFG["ig_user_id"]
 
 
 def image_url(spec, n):

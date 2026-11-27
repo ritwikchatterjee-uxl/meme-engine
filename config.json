@@ -14,5 +14,7 @@
     "green": "#22C55E",
     "red": "#EF4444",
     "accent": "#F5B700"
-  }
+  },
+  "graph_host": "https://graph.facebook.com",
+  "ig_user_id": "17841469241129271"
 }
