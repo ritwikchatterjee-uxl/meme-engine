@@ -27,8 +27,13 @@ STALE_HOURS = 3        # posts this late are skipped; the weekly run reschedules
 MAX_ATTEMPTS = 3       # after this many failures a post moves to posts/failed/
 
 
+def _env(name, default=None):
+    v = os.environ.get(name)
+    return v.strip().lstrip("﻿").strip() if v else default
+
+
 def token():
-    t = os.environ.get("IG_ACCESS_TOKEN")
+    t = _env("IG_ACCESS_TOKEN")
     if not t:
         sys.exit("IG_ACCESS_TOKEN not set")
     return t
@@ -46,7 +51,7 @@ def call(method, path, **params):
 
 def ig_user_id():
     # system-user token: /me is the system user, so the IG account id must be explicit
-    return os.environ.get("IG_USER_ID") or CFG["ig_user_id"]
+    return _env("IG_USER_ID") or CFG["ig_user_id"]
 
 
 def image_url(spec, n):

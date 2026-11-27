@@ -10,8 +10,8 @@ import requests
 ROOT = Path(__file__).resolve().parent.parent
 CFG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 API = f"{CFG['graph_host']}/{CFG['graph_version']}"
-IG_ID = os.environ.get("IG_USER_ID") or CFG["ig_user_id"]
-TOKEN = os.environ["IG_ACCESS_TOKEN"]
+IG_ID = (os.environ.get("IG_USER_ID") or CFG["ig_user_id"]).strip().lstrip("﻿").strip()
+TOKEN = os.environ["IG_ACCESS_TOKEN"].strip().lstrip("﻿").strip()
 METRICS = ["reach", "likes", "comments", "saved", "shares", "views", "total_interactions", "follows", "profile_visits"]
 
 
