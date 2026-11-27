@@ -1,24 +1,54 @@
 {
   "id": "2026-12-01-3",
   "tags": {
-    "pillar": "jargon-as-life",
-    "format": "quote",
-    "lang": "english"
+    "pillar": "work-life",
+    "format": "chart",
+    "lang": "hinglish"
   },
-  "scheduled_utc": "2026-12-01T08:30:00Z",
+  "scheduled_utc": "2026-12-01T15:00:00Z",
   "slides": [
     {
-      "template": "quote",
-      "text": "I don't procrastinate. I'm holding a long position in tomorrow.",
-      "source": "Theta decay, personified"
+      "template": "chart",
+      "title": "Meri motivation during articleship",
+      "points": [
+        95,
+        90,
+        70,
+        45,
+        50,
+        25,
+        60,
+        20
+      ],
+      "up": false,
+      "notes": [
+        {
+          "i": 0,
+          "text": "Day 1: Big 4 dreams"
+        },
+        {
+          "i": 3,
+          "text": "First vouching season"
+        },
+        {
+          "i": 6,
+          "text": "Stipend credited"
+        },
+        {
+          "i": 7,
+          "text": "Stipend spent"
+        }
+      ],
+      "xlabel": "Months of articleship ->"
     }
   ],
-  "caption": "Time decay is real and it's coming for my syllabus.",
+  "caption": "Stipend ka half-life sirf 48 hours hai.",
   "hashtags": [
-    "#procrastination",
-    "#optionstrading",
-    "#financememes",
-    "#studymemes",
-    "#cfa"
+    "#castudents",
+    "#cainter",
+    "#cafinal",
+    "#articleship",
+    "#charteredaccountant",
+    "#financememes"
   ]
 }

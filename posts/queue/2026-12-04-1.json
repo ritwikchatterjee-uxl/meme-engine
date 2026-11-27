@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-04-1",
+  "tags": {
+    "pillar": "exam-pain",
+    "format": "versus",
+    "lang": "english"
+  },
+  "scheduled_utc": "2026-12-04T07:00:00Z",
+  "slides": [
+    {
+      "template": "versus",
+      "top_label": "What I studied",
+      "top": "Every formula, every example, every end-of-chapter question. Twice.",
+      "bottom_label": "What came in the exam",
+      "bottom": "A case study about a pension fund in a country I'd never heard of"
+    }
+  ],
+  "caption": "The curriculum is a suggestion. The exam is a surprise.",
+  "hashtags": [
+    "#cfa",
+    "#cfalevel1",
+    "#frm",
+    "#castudents",
+    "#financememes",
+    "#financestudents"
+  ]
+}

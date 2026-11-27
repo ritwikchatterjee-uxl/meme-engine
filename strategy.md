@@ -23,12 +23,20 @@ The voice is a tired but witty finance student or analyst. It mixes English and 
 - Carousels: 2–5 slides on one theme. These get the most saves and shares.
 - Reels: later (phase 2), once static formats show what works.
 
-## Cadence (tripled on 2026-11-28, at the owner's request)
-- 6 feed posts a day, 42 a week. At least 2 hours between posts; the publisher enforces this.
-- Slots (IST to UTC): 08:30 = 03:00, 11:30 = 06:00, 14:00 = 08:30, 17:30 = 12:00, 20:00 = 14:30, 22:30 = 17:00.
-- Put carousels and the strongest post of the day in the 20:00 or 22:30 slot.
+## Cadence (set 2026-11-28 by the strategist; reviewed weekly)
+- **4 feed posts a day (28 a week).** At least 2 hours between posts; the publisher enforces this.
+- Slots (IST to UTC): 12:30 = 07:00 (lunch scroll), 17:30 = 12:00 (commute), 20:30 = 15:00 (prime time), 22:30 = 17:00 (late-night student scroll).
+- At least 3 carousels a week, all in the 20:30 slot. Put the day's strongest post at 20:30 or 22:30.
 - Never post the same template twice in a row. Rotate pillars through the day.
-- Risk to watch: at this volume, reach per post may fall. If average reach per post drops more than 30% for two straight weeks while total reach stays flat, cut back to 4 a day and record that in the Learnings log.
+- Why 4 and not 6:
+  - Joke quality is the scarce resource. A weak meme gets scrolled past, and that signal hurts the next post's distribution.
+  - At 0 followers, each post competes with our own other posts for the same initial test audience.
+  - 28 a week keeps the weekly Claude run inside the token budget.
+  - This volume is still at the high end of what top meme pages post.
+- Rules for changing it (the weekly review applies them):
+  - **Scale to 5–6 a day** when, for 2 straight weeks, the bottom quartile of posts still gets 50% or more of the median reach, and shares+saves per reach is not falling.
+  - **Cut to 3 a day** when average reach per post falls more than 30% week on week for 2 weeks while total reach is flat.
+- Phase 2 (after about 60 posts): add 1 Reel a day made from the week's best static memes, and daily Stories that reshare the best post.
 
 ## Captions and hashtags
 - Captions: 1–2 lines with a hook or question that invites comments ("Tag the friend who..."). Add the 3–6 word Hinglish punchline where it fits.

@@ -1,46 +1,23 @@
 {
   "id": "2026-12-01-4",
   "tags": {
-    "pillar": "exam-pain",
-    "format": "terminal",
-    "lang": "english"
+    "pillar": "market-humbling",
+    "format": "tweet",
+    "lang": "hinglish"
   },
-  "scheduled_utc": "2026-12-01T12:00:00Z",
+  "scheduled_utc": "2026-12-01T17:00:00Z",
   "slides": [
     {
-      "template": "terminal",
-      "title": "Result Day  |  LIVE",
-      "rows": [
-        {
-          "name": "Heart rate",
-          "value": "Circuit breaker hit",
-          "chg": 180.0
-        },
-        {
-          "name": "Results website",
-          "value": "Down since 10:59 AM",
-          "chg": -100.0
-        },
-        {
-          "name": "Relatives' calls",
-          "value": "Unusual volume",
-          "chg": 400.0
-        },
-        {
-          "name": "Hope",
-          "value": "Highly volatile",
-          "chg": -63.0
-        }
-      ],
-      "footer": "Trading halted on the family WhatsApp group"
+      "template": "tweet",
+      "text": "Papa: FD mein daal de, safe hai\n\nMe, a CFA L1 candidate: Papa, technically the real return after inflation and tax is—\n\nPapa: FD mein daal de."
     }
   ],
-  "caption": "Refresh. Refresh. Refresh. Tag someone waiting for results.",
+  "caption": "Indian parents have been running a risk-free strategy since 1990. Tag your Papa.",
   "hashtags": [
-    "#resultday",
-    "#castudents",
+    "#fixeddeposit",
+    "#personalfinance",
+    "#financememes",
     "#cfa",
-    "#frm",
-    "#financememes"
+    "#indianparents"
   ]
 }

@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-03-4",
+  "tags": {
+    "pillar": "exam-pain",
+    "format": "chart",
+    "lang": "english"
+  },
+  "scheduled_utc": "2026-12-03T17:00:00Z",
+  "slides": [
+    {
+      "template": "chart",
+      "title": "My understanding of Basel norms",
+      "points": [
+        60,
+        75,
+        55,
+        65,
+        40,
+        30,
+        12
+      ],
+      "up": false,
+      "notes": [
+        {
+          "i": 1,
+          "text": "Basel I: okay"
+        },
+        {
+          "i": 3,
+          "text": "Basel II: hmm"
+        },
+        {
+          "i": 5,
+          "text": "Basel III: what"
+        },
+        {
+          "i": 6,
+          "text": "Basel III endgame"
+        }
+      ],
+      "xlabel": "Pages of the FRM curriculum ->"
+    }
+  ],
+  "caption": "Every Basel accord adds 3 ratios and removes 3 years of my life.",
+  "hashtags": [
+    "#frm",
+    "#frmpart2",
+    "#banking",
+    "#riskmanagement",
+    "#financememes"
+  ]
+}

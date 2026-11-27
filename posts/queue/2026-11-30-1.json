@@ -2,23 +2,45 @@
   "id": "2026-11-30-1",
   "tags": {
     "pillar": "jargon-as-life",
-    "format": "quote",
-    "lang": "english"
+    "format": "terminal",
+    "lang": "hinglish"
   },
-  "scheduled_utc": "2026-11-30T03:00:00Z",
+  "scheduled_utc": "2026-11-30T07:00:00Z",
   "slides": [
     {
-      "template": "quote",
-      "text": "Correlations go to 1 in a crisis. So do all my exam dates, assignments and family functions.",
-      "source": "Every FRM candidate"
+      "template": "terminal",
+      "title": "Hostel Mess Exchange",
+      "rows": [
+        {
+          "name": "Paneer",
+          "value": "Not seen since Q2",
+          "chg": -99.0
+        },
+        {
+          "name": "Dal water content",
+          "value": "Diluted again",
+          "chg": 340.0
+        },
+        {
+          "name": "2 AM Maggi demand",
+          "value": "Inelastic",
+          "chg": 18.5
+        },
+        {
+          "name": "Mess fees",
+          "value": "Annual hike, as always",
+          "chg": 12.0
+        }
+      ],
+      "footer": "Analyst note: quality down, price up. Classic stagflation."
     }
   ],
-  "caption": "Diversification failed exactly when I needed it.",
+  "caption": "Hostel economics is the only economics that makes sense.",
   "hashtags": [
-    "#frm",
-    "#riskmanagement",
+    "#hostellife",
+    "#economicsmemes",
     "#financememes",
-    "#cfa",
-    "#financestudents"
+    "#collegememes",
+    "#castudents"
   ]
 }

@@ -1,24 +1,41 @@
 {
   "id": "2026-12-02-3",
   "tags": {
-    "pillar": "work-life",
-    "format": "tweet",
-    "lang": "hinglish"
+    "pillar": "market-humbling",
+    "format": "carousel",
+    "lang": "english"
   },
-  "scheduled_utc": "2026-12-02T08:30:00Z",
+  "scheduled_utc": "2026-12-02T15:00:00Z",
   "slides": [
     {
+      "template": "quote",
+      "text": "The 5 stages of a first-time trader",
+      "source": "swipe ->"
+    },
+    {
       "template": "tweet",
-      "text": "Stipend aate hi: Zomato, Swiggy, Amazon\n\n2 din baad: 'Bhai 500 udhaar dega?'\n\nLiquidity crisis aur kya hota hai"
+      "text": "Stage 1: Watches one YouTube video. Opens a demat account the same night."
+    },
+    {
+      "template": "tweet",
+      "text": "Stage 2: First trade is green. Calculates early retirement date."
+    },
+    {
+      "template": "tweet",
+      "text": "Stage 3: Discovers F&O. Starts calling himself 'a full-time trader'."
+    },
+    {
+      "template": "tweet",
+      "text": "Stage 4: Portfolio quietly becomes a 'long-term investment'."
     }
   ],
-  "caption": "Cash flow statement of every articleship student.",
+  "caption": "Which stage are you at? Be honest.",
   "hashtags": [
-    "#castudents",
-    "#cainter",
-    "#cafinal",
-    "#articleship",
-    "#charteredaccountant",
-    "#financememes"
+    "#stockmarketindia",
+    "#dalalstreet",
+    "#financememes",
+    "#nifty50",
+    "#tradingmemes",
+    "#investing"
   ]
 }

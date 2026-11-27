@@ -1,27 +1,26 @@
 {
   "id": "2026-12-02-2",
   "tags": {
-    "pillar": "exam-pain",
+    "pillar": "work-life",
     "format": "versus",
     "lang": "english"
   },
-  "scheduled_utc": "2026-12-02T06:00:00Z",
+  "scheduled_utc": "2026-12-02T12:00:00Z",
   "slides": [
     {
       "template": "versus",
-      "top_label": "What I studied",
-      "top": "Every formula, every example, every end-of-chapter question. Twice.",
-      "bottom_label": "What came in the exam",
-      "bottom": "A case study about a pension fund in a country I'd never heard of"
+      "top_label": "Excel in college",
+      "top": "SUM, AVERAGE, and a colourful pie chart",
+      "bottom_label": "Excel at work",
+      "bottom": "Nested INDEX-MATCH, 47 tabs, and a file called FINAL_v7_actualfinal(2).xlsx"
     }
   ],
-  "caption": "The curriculum is a suggestion. The exam is a surprise.",
+  "caption": "Ctrl+Z is the only thing keeping me employed.",
   "hashtags": [
-    "#cfa",
-    "#cfalevel1",
-    "#frm",
-    "#castudents",
+    "#excel",
+    "#corporatelife",
     "#financememes",
-    "#financestudents"
+    "#analystlife",
+    "#castudents"
   ]
 }

@@ -2,22 +2,46 @@
   "id": "2026-11-30-2",
   "tags": {
     "pillar": "jargon-as-life",
-    "format": "tweet",
+    "format": "terminal",
     "lang": "english"
   },
-  "scheduled_utc": "2026-11-30T06:00:00Z",
+  "scheduled_utc": "2026-11-30T12:00:00Z",
   "slides": [
     {
-      "template": "tweet",
-      "text": "Economics students when Maggi goes up by Rs 2:\n'Ah yes, cost-push inflation.'\n\nThen they buy two packets anyway.\nPerfectly inelastic demand."
+      "template": "terminal",
+      "title": "Life Terminal  |  LIVE",
+      "rows": [
+        {
+          "name": "Sleep schedule",
+          "value": "Vol: extreme",
+          "chg": -38.4
+        },
+        {
+          "name": "Chai consumption",
+          "value": "ATH",
+          "chg": 212.0
+        },
+        {
+          "name": "Social life",
+          "value": "Delisted",
+          "chg": -100.0
+        },
+        {
+          "name": "Mock test score",
+          "value": "Mean reverting",
+          "chg": 3.1
+        }
+      ],
+      "footer": "Analyst note: fundamentals weak, but the copium is strong"
     }
   ],
-  "caption": "Theory: 10/10. Self-control: 0/10.",
+  "caption": "Portfolio of a finance student, Q4 edition.",
   "hashtags": [
-    "#economics",
-    "#economicsmemes",
+    "#cfa",
+    "#cfalevel1",
+    "#frm",
+    "#castudents",
     "#financememes",
-    "#financestudents",
-    "#inflation"
+    "#financestudents"
   ]
 }

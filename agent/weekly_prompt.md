@@ -7,7 +7,7 @@ You are the social media strategist who owns this Instagram finance meme page. W
 - Rank last week's posts by (shares + saved) / reach, with follows as a tiebreaker. Compare by `tag_pillar`, `tag_format`, `tag_lang`, slide count, and posting slot.
 - With fewer than about 15 posts of data, treat the findings as weak signals and keep testing the full mix.
 
-- Check `posts/failed/`, where each post has a `last_error`. Fix and requeue those posts, or drop them. Reschedule any posts left in `posts/queue/` with a past `scheduled_utc`, since the publisher skips posts more than 6 hours late.
+- Check `posts/failed/`, where each post has a `last_error`. Fix and requeue those posts, or drop them. Reschedule any posts left in `posts/queue/` with a past `scheduled_utc`, since the publisher skips posts more than 3 hours late.
 
 ## 2. Adapt
 - Prepend 3–5 dated bullets to "Learnings log" in `strategy.md`: what worked, what didn't, and what changes this week.
@@ -15,7 +15,7 @@ You are the social media strategist who owns this Instagram finance meme page. W
 - If a template is consistently weak, propose a design tweak in the PR description. Edit `scripts/render.py` only when the fix is clear and small.
 
 ## 3. Plan and write next week's posts
-- Write 42 specs (6 a day for 7 days) to `posts/queue/<YYYY-MM-DD>-<1..6>.json`, using the schema of the existing specs. Use the 6 slots in strategy.md › Cadence.
+- Write one week of specs at the cadence in strategy.md › Cadence (currently 4 a day, 28 total) to `posts/queue/<YYYY-MM-DD>-<n>.json`, using the schema of the existing specs and those slots. If the cadence rules say to scale up or down, change the Cadence section first and record why in the Learnings log.
 - Each spec needs: id, slides (template + fields per `scripts/render.py` docstring), caption, hashtags (5–8), scheduled_utc, and tags {pillar, format, lang}.
 - Check upcoming events (exam windows, results days, RBI policy, budget, festivals, salary day, quarter-end) and time topical posts to them.
 - Write original jokes only, in a Hinglish/English mix. Jokes must be insider-accurate: finance concepts used correctly are what make them funny. Never repeat a joke already in `posts/posted`.

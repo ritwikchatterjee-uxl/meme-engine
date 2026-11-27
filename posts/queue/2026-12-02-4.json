@@ -1,23 +1,24 @@
 {
   "id": "2026-12-02-4",
   "tags": {
-    "pillar": "exam-pain",
-    "format": "tweet",
+    "pillar": "jargon-as-life",
+    "format": "quote",
     "lang": "english"
   },
-  "scheduled_utc": "2026-12-02T12:00:00Z",
+  "scheduled_utc": "2026-12-02T17:00:00Z",
   "slides": [
     {
-      "template": "tweet",
-      "text": "CFA Level 3 candidates explaining to relatives that it's not a degree, it's a 'charter', and no, they still can't tell them which stock to buy"
+      "template": "quote",
+      "text": "I don't procrastinate. I'm holding a long position in tomorrow.",
+      "source": "Theta decay, personified"
     }
   ],
-  "caption": "Relatives at every wedding season, explained.",
+  "caption": "Time decay is real and it's coming for my syllabus.",
   "hashtags": [
-    "#cfa",
-    "#cfalevel3",
-    "#cfacharter",
+    "#procrastination",
+    "#optionstrading",
     "#financememes",
-    "#weddingseason"
+    "#studymemes",
+    "#cfa"
   ]
 }

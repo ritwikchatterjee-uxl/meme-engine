@@ -1,26 +1,27 @@
 {
   "id": "2026-12-01-2",
   "tags": {
-    "pillar": "work-life",
+    "pillar": "exam-pain",
     "format": "versus",
-    "lang": "english"
+    "lang": "hinglish"
   },
-  "scheduled_utc": "2026-12-01T06:00:00Z",
+  "scheduled_utc": "2026-12-01T12:00:00Z",
   "slides": [
     {
       "template": "versus",
-      "top_label": "Excel in college",
-      "top": "SUM, AVERAGE, and a colourful pie chart",
-      "bottom_label": "Excel at work",
-      "bottom": "Nested INDEX-MATCH, 47 tabs, and a file called FINAL_v7_actualfinal(2).xlsx"
+      "top_label": "Study plan (Day 1)",
+      "top": "6 AM uthna, 8 hours padhai, revision every Sunday, notes colour-coded",
+      "bottom_label": "Study plan (Day 4)",
+      "bottom": "Bas aaj Instagram pe finance memes dekh ke 'learning' kar raha hoon"
     }
   ],
-  "caption": "Ctrl+Z is the only thing keeping me employed.",
+  "caption": "Technically this counts as revision. Right?",
   "hashtags": [
-    "#excel",
-    "#corporatelife",
-    "#financememes",
-    "#analystlife",
-    "#castudents"
+    "#castudents",
+    "#cainter",
+    "#cafinal",
+    "#cfa",
+    "#studymemes",
+    "#financememes"
   ]
 }

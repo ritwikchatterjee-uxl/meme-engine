@@ -2,26 +2,40 @@
   "id": "2026-11-30-3",
   "tags": {
     "pillar": "exam-pain",
-    "format": "versus",
-    "lang": "hinglish"
+    "format": "carousel",
+    "lang": "english"
   },
-  "scheduled_utc": "2026-11-30T08:30:00Z",
+  "scheduled_utc": "2026-11-30T15:00:00Z",
   "slides": [
     {
-      "template": "versus",
-      "top_label": "Study plan (Day 1)",
-      "top": "6 AM uthna, 8 hours padhai, revision every Sunday, notes colour-coded",
-      "bottom_label": "Study plan (Day 4)",
-      "bottom": "Bas aaj Instagram pe finance memes dekh ke 'learning' kar raha hoon"
+      "template": "quote",
+      "text": "CFA topics, explained as relationships",
+      "source": "swipe ->"
+    },
+    {
+      "template": "tweet",
+      "text": "Ethics: everyone says it's the easy one. It still breaks you on exam day."
+    },
+    {
+      "template": "tweet",
+      "text": "FRA: has too many rules, and keeps changing the standards on you."
+    },
+    {
+      "template": "tweet",
+      "text": "Derivatives: you never really understood them, and you're not sure they wanted to be understood."
+    },
+    {
+      "template": "tweet",
+      "text": "Quant: only shows up when it needs you to prove something."
     }
   ],
-  "caption": "Technically this counts as revision. Right?",
+  "caption": "Which topic is your toxic ex? Comment below.",
   "hashtags": [
-    "#castudents",
-    "#cainter",
-    "#cafinal",
     "#cfa",
-    "#studymemes",
-    "#financememes"
+    "#cfalevel1",
+    "#frm",
+    "#castudents",
+    "#financememes",
+    "#financestudents"
   ]
 }

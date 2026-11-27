@@ -2,7 +2,7 @@
 
 ## How it works (zero cost)
 ```
-Weekly (Saturday)  Claude cloud task  ->  reads insights + strategy, writes 42 posts (6/day), renders, opens a PR
+Weekly (Saturday)  Claude cloud task  ->  reads insights + strategy, writes the week's posts (currently 28, 4/day), renders, opens a PR
 You                merge the PR on GitHub (phone app is fine)   <- approval gate; later auto_approve=true
 Hourly             GitHub Actions     ->  publishes due posts via the official Instagram API
 Daily              GitHub Actions     ->  pulls insights into data/insights.csv

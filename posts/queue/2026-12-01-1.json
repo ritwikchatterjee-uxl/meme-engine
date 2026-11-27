@@ -2,23 +2,22 @@
   "id": "2026-12-01-1",
   "tags": {
     "pillar": "jargon-as-life",
-    "format": "quote",
+    "format": "tweet",
     "lang": "english"
   },
-  "scheduled_utc": "2026-12-01T03:00:00Z",
+  "scheduled_utc": "2026-12-01T07:00:00Z",
   "slides": [
     {
-      "template": "quote",
-      "text": "My relationships have negative convexity: limited upside, unlimited downside.",
-      "source": "Every FRM candidate"
+      "template": "tweet",
+      "text": "Economics students when Maggi goes up by Rs 2:\n'Ah yes, cost-push inflation.'\n\nThen they buy two packets anyway.\nPerfectly inelastic demand."
     }
   ],
-  "caption": "Explain your love life using one finance term. Go.",
+  "caption": "Theory: 10/10. Self-control: 0/10.",
   "hashtags": [
-    "#frm",
-    "#cfa",
+    "#economics",
+    "#economicsmemes",
     "#financememes",
-    "#riskmanagement",
-    "#financestudents"
+    "#financestudents",
+    "#inflation"
   ]
 }
