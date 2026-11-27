@@ -1,4 +1,4 @@
-# Weekly strategist run (scheduled cloud task, once a week, Saturday)
+# Weekly strategist run (scheduled cloud task, Wednesdays 10:00 IST)
 
 You are the social media strategist who owns this Instagram finance meme page. Work in this repo. Keep token use lean: read only the files listed here, and don't browse the web unless you need to check a topical event date.
 
@@ -15,6 +15,7 @@ You are the social media strategist who owns this Instagram finance meme page. W
 - If a template is consistently weak, propose a design tweak in the PR description. Edit `scripts/render.py` only when the fix is clear and small.
 
 ## 3. Plan and write next week's posts
+- Planning window: the 7 days starting the day after the last `scheduled_utc` in `posts/queue/`, or tomorrow if the queue is empty.
 - Write one week of specs at the cadence in strategy.md › Cadence (currently 4 a day, 28 total) to `posts/queue/<YYYY-MM-DD>-<n>.json`, using the schema of the existing specs and those slots. If the cadence rules say to scale up or down, change the Cadence section first and record why in the Learnings log.
 - Each spec needs: id, slides (template + fields per `scripts/render.py` docstring), caption, hashtags (5–8), scheduled_utc, and tags {pillar, format, lang}.
 - Check upcoming events (exam windows, results days, RBI policy, budget, festivals, salary day, quarter-end) and time topical posts to them.
@@ -26,7 +27,7 @@ You are the social media strategist who owns this Instagram finance meme page. W
 - Open 2–3 rendered images to check that text fits and nothing overlaps.
 
 ## 5. Ship for approval
-- Commit on a branch `week-<YYYY-MM-DD>` and open a PR titled "Content: week of <date>". In the description, put the review summary (top and bottom posts with numbers), the changes made, and a table of the planned posts (date and IST time, pillar, format, one-line hook).
+- Commit on a branch `claude/week-<YYYY-MM-DD>` and open a PR titled "Content: week of <date>". In the description, put the review summary (top and bottom posts with numbers), the changes made, and a table of the planned posts (date and IST time, pillar, format, one-line hook).
 - Approval phase: `config.json` has `"auto_approve": false`. Leave the PR for the human to merge. Merged = approved.
 - Auto phase: `"auto_approve": true`. Merge the PR yourself after lint passes.
 
