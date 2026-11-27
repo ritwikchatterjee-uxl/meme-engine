@@ -15,7 +15,7 @@ You are the social media strategist who owns this Instagram finance meme page. W
 - If a template is consistently weak, propose a design tweak in the PR description. Edit `scripts/render.py` only when the fix is clear and small.
 
 ## 3. Plan and write next week's posts
-- Write 10–12 specs to `posts/queue/<YYYY-MM-DD>-<a|b>.json`, using the schema of the existing specs. Fill both daily slots: 07:30 and 15:30 UTC (13:00 and 21:00 IST). Sunday is lighter.
+- Write 42 specs (6 a day for 7 days) to `posts/queue/<YYYY-MM-DD>-<1..6>.json`, using the schema of the existing specs. Use the 6 slots in strategy.md › Cadence.
 - Each spec needs: id, slides (template + fields per `scripts/render.py` docstring), caption, hashtags (5–8), scheduled_utc, and tags {pillar, format, lang}.
 - Check upcoming events (exam windows, results days, RBI policy, budget, festivals, salary day, quarter-end) and time topical posts to them.
 - Write original jokes only, in a Hinglish/English mix. Jokes must be insider-accurate: finance concepts used correctly are what make them funny. Never repeat a joke already in `posts/posted`.

@@ -1,0 +1,50 @@
+{
+  "id": "2026-11-29-3",
+  "tags": {
+    "pillar": "market-humbling",
+    "format": "chart",
+    "lang": "english"
+  },
+  "scheduled_utc": "2026-11-29T08:30:00Z",
+  "slides": [
+    {
+      "template": "chart",
+      "title": "My portfolio after I tell my friends I started investing",
+      "points": [
+        50,
+        62,
+        58,
+        45,
+        38,
+        30,
+        34,
+        18
+      ],
+      "up": false,
+      "notes": [
+        {
+          "i": 1,
+          "text": "Told the group chat"
+        },
+        {
+          "i": 4,
+          "text": "Bought the dip"
+        },
+        {
+          "i": 7,
+          "text": "Stopped telling friends"
+        }
+      ],
+      "xlabel": "Weeks since becoming 'an investor' ->"
+    }
+  ],
+  "caption": "Never announce your portfolio. The market is listening.",
+  "hashtags": [
+    "#stockmarketindia",
+    "#dalalstreet",
+    "#financememes",
+    "#nifty50",
+    "#tradingmemes",
+    "#investing"
+  ]
+}

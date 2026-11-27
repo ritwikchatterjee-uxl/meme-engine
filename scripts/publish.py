@@ -22,8 +22,8 @@ ROOT = Path(__file__).resolve().parent.parent
 CFG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 API = f"{CFG['graph_host']}/{CFG['graph_version']}"
 MAX_PER_RUN = 1
-MIN_GAP_HOURS = 4      # never post twice within this window (stops a backlog flood)
-STALE_HOURS = 6        # posts this late are skipped; the weekly run reschedules them
+MIN_GAP_HOURS = 2      # never post twice within this window (stops a backlog flood)
+STALE_HOURS = 3        # posts this late are skipped; the weekly run reschedules them
 MAX_ATTEMPTS = 3       # after this many failures a post moves to posts/failed/
 
 

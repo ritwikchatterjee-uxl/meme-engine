@@ -23,12 +23,12 @@ The voice is a tired but witty finance student or analyst. It mixes English and 
 - Carousels: 2–5 slides on one theme. These get the most saves and shares.
 - Reels: later (phase 2), once static formats show what works.
 
-## Cadence
-- About 10–12 posts a week, roughly 1–2 a day.
-- Default slots (IST): 13:00 (lunch scroll) and 21:00 (night scroll).
-- In UTC: 07:30 and 15:30.
-- Carousels go in the 21:00 slot.
-- Sunday is lighter.
+## Cadence (tripled on 2026-11-28, at the owner's request)
+- 6 feed posts a day, 42 a week. At least 2 hours between posts; the publisher enforces this.
+- Slots (IST to UTC): 08:30 = 03:00, 11:30 = 06:00, 14:00 = 08:30, 17:30 = 12:00, 20:00 = 14:30, 22:30 = 17:00.
+- Put carousels and the strongest post of the day in the 20:00 or 22:30 slot.
+- Never post the same template twice in a row. Rotate pillars through the day.
+- Risk to watch: at this volume, reach per post may fall. If average reach per post drops more than 30% for two straight weeks while total reach stays flat, cut back to 4 a day and record that in the Learnings log.
 
 ## Captions and hashtags
 - Captions: 1–2 lines with a hook or question that invites comments ("Tag the friend who..."). Add the 3–6 word Hinglish punchline where it fits.

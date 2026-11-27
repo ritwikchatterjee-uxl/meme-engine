@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-01-2",
+  "tags": {
+    "pillar": "work-life",
+    "format": "versus",
+    "lang": "english"
+  },
+  "scheduled_utc": "2026-12-01T06:00:00Z",
+  "slides": [
+    {
+      "template": "versus",
+      "top_label": "Excel in college",
+      "top": "SUM, AVERAGE, and a colourful pie chart",
+      "bottom_label": "Excel at work",
+      "bottom": "Nested INDEX-MATCH, 47 tabs, and a file called FINAL_v7_actualfinal(2).xlsx"
+    }
+  ],
+  "caption": "Ctrl+Z is the only thing keeping me employed.",
+  "hashtags": [
+    "#excel",
+    "#corporatelife",
+    "#financememes",
+    "#analystlife",
+    "#castudents"
+  ]
+}
