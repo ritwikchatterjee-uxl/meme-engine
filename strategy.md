@@ -36,7 +36,8 @@ The voice is a tired but witty finance student or analyst. It mixes English and 
 - Rules for changing it (the weekly review applies them):
   - **Scale to 5–6 a day** when, for 2 straight weeks, the bottom quartile of posts still gets 50% or more of the median reach, and shares+saves per reach is not falling.
   - **Cut to 3 a day** when average reach per post falls more than 30% week on week for 2 weeks while total reach is flat.
-- Phase 2 (after about 60 posts): add 1 Reel a day made from the week's best static memes, and daily Stories that reshare the best post.
+- **Plus 1 Reel a day at 14:30 IST (09:00 UTC), started 2026-11-29.** Each Reel re-cuts an already-approved meme from an earlier day as a 9:16 video (`scripts/make_reels.py`, `scripts/reel.py`), with a short `reel_hook` line on top. Why: at 0 followers, feed posts reach almost nobody, and Reels are the surface Instagram shows to non-followers. Pick the source by best (shares + saved) / reach once there's data; until then, carousels and charts first.
+- Later: daily Stories resharing the best post (the API supports Stories), and original Reels (not re-cuts) once re-cuts show which topics travel.
 
 ## Captions and hashtags
 - Captions: 1–2 lines with a hook or question that invites comments ("Tag the friend who..."). Add the 3–6 word Hinglish punchline where it fits.
@@ -54,7 +55,9 @@ The voice is a tired but witty finance student or analyst. It mixes English and 
 - Post consistently. Engagement in the first hour matters, so post at the defined slots.
 - Carousels and relatable "tag a friend" hooks drive shares, and shares drive reach.
 - Around exam windows (CFA: Feb/May/Aug/Nov; FRM: May/Nov; CA: May/Sep/Jan), increase exam-pain content.
-- Phase 2 (after about 30 posts): Reels made from slideshows of the best static posts, plus collab posts with similar-sized pages. The user does the outreach; the agent drafts the DMs.
+- Reels daily (see Cadence). These are the main non-follower reach lever.
+- Collab posts with similar-sized pages: the human does the outreach (DM drafts in `growth/playbook.md`); once a page agrees, add `"collaborators": ["their_handle"]` to the spec and the post appears on both profiles.
+- The human's daily 15 minutes (see `growth/playbook.md`): comment genuinely and early on posts from bigger finance meme pages, reply to every comment on our posts in the first hour, and share the day's best post to Stories.
 - Never use auto-follow, auto-like, auto-comment, auto-DM, or follow/unfollow. They get accounts banned.
 
 ## Learnings log (the weekly agent appends here; newest first)

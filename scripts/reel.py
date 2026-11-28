@@ -5,7 +5,7 @@ A reel spec is a normal spec plus:
   "kind": "reel"
   "reel_hook": "optional short line shown above the meme"  (lint checks it like any other text)
   "source_id": "id of the feed post it repurposes" (bookkeeping only)
-Each slide is shown SINGLE_SECS (1 slide) or MULTI_SECS (carousels). Needs ffmpeg on PATH
+With a reel_hook, a carousel's cover slide is dropped. Each slide is shown SINGLE_SECS (1 slide) or MULTI_SECS (carousels). Needs ffmpeg on PATH
 (GitHub's ubuntu runners have it) or the imageio-ffmpeg package.
 
 Usage: python scripts/reel.py --id X     # build posts/videos/<id>.mp4 from the queue spec (for previews)
@@ -57,11 +57,14 @@ def build_reel(spec, out_dir=None):
     out_dir.mkdir(parents=True, exist_ok=True)
     out = out_dir / f"{spec['id']}.mp4"
     n = len(spec["slides"])
+    # a carousel's cover slide says "swipe ->"; when the reel has its own hook, the hook replaces the cover
+    first = 2 if n > 1 and spec.get("reel_hook") else 1
     secs = SINGLE_SECS if n == 1 else MULTI_SECS
+    count = n - first + 1
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         lines = []
-        for i in range(1, n + 1):
+        for i in range(first, n + 1):
             p = tmp / f"f{i}.png"
             frame(spec, i).save(p)
             lines += [f"file '{p.as_posix()}'", f"duration {secs}"]
@@ -71,7 +74,7 @@ def build_reel(spec, out_dir=None):
                "-f", "concat", "-safe", "0", "-i", str(tmp / "list.txt"),
                "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
                "-vf", "fps=30,format=yuv420p", "-c:v", "libx264", "-profile:v", "high", "-crf", "20",
-               "-g", "60", "-c:a", "aac", "-b:a", "128k", "-t", str(secs * n),
+               "-g", "60", "-c:a", "aac", "-b:a", "128k", "-t", str(secs * count),
                "-movflags", "+faststart", str(out)]
         subprocess.run(cmd, check=True)
     return out
