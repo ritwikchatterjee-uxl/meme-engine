@@ -23,7 +23,7 @@ You are the social media strategist who owns this Instagram finance meme page. W
 - Obey every red line in `strategy.md`.
 
 ## 4. Build and verify
-- `pip install pillow requests`, then `python scripts/render.py`, then `python scripts/lint.py`. Fix any lint failure by rewriting the post.
+- The cloud image's system Pillow is broken, so use a venv: `python3 -m venv /tmp/venv && /tmp/venv/bin/pip install -q pillow requests`, then `/tmp/venv/bin/python scripts/render.py`, then `/tmp/venv/bin/python scripts/lint.py`. Fix any lint failure by rewriting the post.
 - Open 2–3 rendered images to check that text fits and nothing overlaps.
 
 ## 5. Ship for approval
