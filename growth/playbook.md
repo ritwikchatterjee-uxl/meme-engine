@@ -31,10 +31,12 @@ Start with the inspiration pages the owner named: **@volateality** and **@wallst
 - Follow these pages from our account (following 20–40 niche pages also helps Instagram learn what our page is about). Never use follow/unfollow tactics.
 - Write the final list below so the weekly run can use it.
 
-Target pages (fill in):
-- @volateality
-- @wallstbets
--
+Target pages (followed from the page account on 2026-11-28; activity checked the same day):
+- **Active, comment here:** @wallstbets (561k), @volateality (53k), @commercian.life (155k, Indian commerce/CA), @missnasdaq (2.6k), @overheardwealthmgmt (12k), @soseconomics (114k, posts every few weeks)
+- **Indian, smaller, worth engaging:** @ca_memes_vala_0 (12k), @ca.memes_ (11k), @stockmarket.memesindia (2k), @sharemarketmemes (1.2k), @just.some.cfa.memes (0.7k)
+- **Followed for topic signal, but dormant (don't spend comment time):** @terribletrader, @entreprenewer, @econ_memess, @daytradingmemes_, @dankibmemes, @capratecraig, @accounting_memes, @realassetzz, @immo_memes, @forexmemeboi, @financememes0, @investment_banking_memes
+- Skip comment threads that turn political (e.g. country-economy news posts on @volateality), whatever the post itself is about.
+- Gap worth noting: very few *active* Indian finance meme pages exist. That's the opening for this page.
 
 ## Collabs (the biggest step up after about 1,000 followers)
 
