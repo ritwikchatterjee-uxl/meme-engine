@@ -24,7 +24,8 @@ COMPETITOR_TAG_SUBSTR = ["icai", "cfainstitute", "garp", "kaplan", "schweser", "
 
 
 def text_of(spec):
-    parts = [spec.get("caption", ""), " ".join(spec.get("hashtags", []))]
+    parts = [spec.get("caption", ""), " ".join(spec.get("hashtags", [])), spec.get("reel_hook", ""),
+             " ".join(spec.get("collaborators", []))]
     for s in spec.get("slides", []):
         for v in s.values():
             if isinstance(v, str):
@@ -43,6 +44,8 @@ def check(spec):
         errs.append("slides must be 1-10")
     if len(spec.get("hashtags", [])) > 15:
         errs.append("too many hashtags (>15)")
+    if len(spec.get("collaborators", [])) > 3:
+        errs.append("max 3 collaborators")
     if len(spec.get("caption", "")) > 2000:
         errs.append("caption too long")
     for tag in spec.get("hashtags", []):

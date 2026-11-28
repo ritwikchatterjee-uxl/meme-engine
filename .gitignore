@@ -4,3 +4,4 @@ __pycache__/
 .ig_token
 *.token
 dashboard/index_doc.json
+posts/videos/

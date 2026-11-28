@@ -4,10 +4,13 @@ Env: IG_ACCESS_TOKEN (never-expiring system-user token), IG_USER_ID (falls back 
 A post is due when scheduled_utc <= now. At most MAX_PER_RUN posts per run (protects against backlog floods).
 On success, the spec moves to posts/posted/ with media_id and posted_utc added.
 Image URLs are served from the public GitHub repo (raw.githubusercontent.com).
+Specs with "kind": "reel" are built into an MP4 (scripts/reel.py) and sent by resumable upload.
+Optional "collaborators": ["handle", ...] (max 3) sends a collab invite on any post type.
 
 Usage: python scripts/publish.py            # publish due posts
        python scripts/publish.py --id X     # publish one post now (test)
        python scripts/publish.py --dry-run
+       python scripts/publish.py --id X --no-publish   # build + upload + wait for FINISHED, but don't publish
 """
 import json, os, sys, time
 from datetime import datetime, timezone
@@ -17,6 +20,7 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from render import image_name  # noqa: E402  (same content-hashed filenames as the renderer)
 from lint import check as lint_check  # noqa: E402
+from reel import build_reel  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CFG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
@@ -67,8 +71,8 @@ def last_posted():
     return max(times) if times else None
 
 
-def wait_ready(container_id):
-    for _ in range(10):
+def wait_ready(container_id, tries=10):
+    for _ in range(tries):
         st = call("GET", container_id, fields="status_code")["status_code"]
         if st == "FINISHED":
             return
@@ -78,27 +82,55 @@ def wait_ready(container_id):
     raise RuntimeError(f"container {container_id} not ready in time")
 
 
-def publish(spec, uid):
+def upload_reel(spec, uid, caption, extra):
+    video = build_reel(spec)
+    c = call("POST", f"{uid}/media", media_type="REELS", upload_type="resumable", caption=caption, **extra)
+    data = video.read_bytes()
+    r = requests.post(c["uri"], data=data, timeout=300, headers={
+        "Authorization": f"OAuth {token()}", "offset": "0", "file_size": str(len(data))})
+    if r.status_code >= 400:
+        raise RuntimeError(f"reel upload -> {r.status_code}: {r.text[:500]}")
+    wait_ready(c["id"], tries=40)  # video processing takes minutes, not seconds
+    return c["id"]
+
+
+def publish(spec, uid, dry=False):
     caption = spec["caption"].strip() + "\n\n" + " ".join(spec["hashtags"])
+    extra = {"collaborators": ",".join(spec["collaborators"][:3])} if spec.get("collaborators") else {}
+    if spec.get("kind") == "reel":
+        c = upload_reel(spec, uid, caption, extra)
+        if dry:
+            print("container FINISHED (not published):", c)
+            return None
+        return call("POST", f"{uid}/media_publish", creation_id=c)["id"]
     n = len(spec["slides"])
     for i in range(1, n + 1):
         if not (ROOT / "posts" / "images" / image_name(spec, i)).exists():
             raise RuntimeError(f"missing image {image_name(spec, i)} (run render.py)")
     if n == 1:
-        c = call("POST", f"{uid}/media", image_url=image_url(spec, 1), caption=caption)["id"]
+        c = call("POST", f"{uid}/media", image_url=image_url(spec, 1), caption=caption, **extra)["id"]
     else:
         kids = []
         for i in range(1, n + 1):
             kid = call("POST", f"{uid}/media", image_url=image_url(spec, i), is_carousel_item="true")["id"]
             wait_ready(kid)
             kids.append(kid)
-        c = call("POST", f"{uid}/media", media_type="CAROUSEL", children=",".join(kids), caption=caption)["id"]
+        c = call("POST", f"{uid}/media", media_type="CAROUSEL", children=",".join(kids), caption=caption, **extra)["id"]
     wait_ready(c)
     return call("POST", f"{uid}/media_publish", creation_id=c)["id"]
 
 
 def main():
     args = sys.argv[1:]
+    if "--reel-test" in args:
+        # pipeline check: cut any queued/posted spec as a reel, upload, wait for FINISHED, never publish
+        want = args[args.index("--reel-test") + 1]
+        for p in [*(ROOT / "posts" / "queue").glob("*.json"), *(ROOT / "posts" / "posted").glob("*.json")]:
+            spec = json.loads(p.read_text(encoding="utf-8"))
+            if spec["id"] == want:
+                publish({**spec, "kind": "reel"}, ig_user_id(), dry=True)
+                return
+        sys.exit(f"no spec {want}")
     forced = args[args.index("--id") + 1] if "--id" in args else None
     now = datetime.now(timezone.utc)
     queue = []
@@ -132,7 +164,9 @@ def main():
         try:
             if errs:
                 raise RuntimeError("lint: " + "; ".join(errs))
-            mid = publish(spec, uid)
+            mid = publish(spec, uid, dry="--no-publish" in args)
+            if mid is None:
+                return
             spec.pop("attempts", None)
             spec.pop("last_error", None)
             spec["media_id"] = mid
