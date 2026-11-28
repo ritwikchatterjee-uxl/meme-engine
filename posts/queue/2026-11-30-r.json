@@ -1,0 +1,43 @@
+{
+  "id": "2026-11-30-r",
+  "kind": "reel",
+  "source_id": "2026-12-03-b",
+  "scheduled_utc": "2026-11-30T09:00:00Z",
+  "slides": [
+    {
+      "template": "quote",
+      "text": "Types of people in articleship",
+      "source": "swipe ->"
+    },
+    {
+      "template": "tweet",
+      "text": "The one who says 'bas 5 minute ka kaam hai' and the audit goes on till 11 PM"
+    },
+    {
+      "template": "tweet",
+      "text": "The one who learned Excel shortcuts and now acts like a Bloomberg terminal"
+    },
+    {
+      "template": "tweet",
+      "text": "The one whose stipend is the real 'contingent liability'"
+    },
+    {
+      "template": "tweet",
+      "text": "The one silently preparing for CA finals in the client's conference room"
+    }
+  ],
+  "caption": "Which one are you? Be honest. Tag your articleship gang.",
+  "hashtags": [
+    "#castudents",
+    "#articleship",
+    "#charteredaccountant",
+    "#cafinal",
+    "#caarticleship"
+  ],
+  "tags": {
+    "pillar": "work-life",
+    "format": "reel",
+    "lang": "hinglish"
+  },
+  "reel_hook": "Every articleship has these people"
+}

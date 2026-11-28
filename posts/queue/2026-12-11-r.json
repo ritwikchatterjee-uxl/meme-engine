@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-11-r",
+  "kind": "reel",
+  "source_id": "2026-12-09-3",
+  "scheduled_utc": "2026-12-11T09:00:00Z",
+  "slides": [
+    {
+      "template": "quote",
+      "text": "Expiry day pe milne wale log",
+      "source": "swipe ->"
+    },
+    {
+      "template": "tweet",
+      "text": "Wo jo bolta hai 'sirf ek lot try karta hoon' aur teen lot ke baad bhi 'bas ek aur'."
+    },
+    {
+      "template": "tweet",
+      "text": "Wo jo premium ko time decay se tez gaayab hote dekh raha hai aur theta ko personally le raha hai."
+    },
+    {
+      "template": "tweet",
+      "text": "Wo jo hedge karne gaya tha aur ek leg lagana bhool gaya."
+    },
+    {
+      "template": "tweet",
+      "text": "Wo jo Monday ko bolega 'maine toh pehle hi bola tha.' (Screenshot: none.)"
+    }
+  ],
+  "caption": "Expiry wala trader kaun hai? Apna role comment karo.",
+  "hashtags": [
+    "#fando",
+    "#stockmarketindia",
+    "#dalalstreet",
+    "#tradingmemes",
+    "#nifty50",
+    "#financememes"
+  ],
+  "tags": {
+    "pillar": "market-humbling",
+    "format": "reel",
+    "lang": "hinglish"
+  },
+  "reel_hook": "People you meet on expiry day"
+}

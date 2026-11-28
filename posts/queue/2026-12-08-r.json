@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-08-r",
+  "kind": "reel",
+  "source_id": "2026-12-05-2",
+  "scheduled_utc": "2026-12-08T09:00:00Z",
+  "slides": [
+    {
+      "template": "chart",
+      "title": "Meri SIP journey",
+      "points": [
+        50,
+        52,
+        55,
+        51,
+        45,
+        40,
+        44,
+        52,
+        60
+      ],
+      "notes": [
+        {
+          "i": 4,
+          "text": "Market gir gaya, SIP pause kar dun?"
+        },
+        {
+          "i": 5,
+          "text": "Nahi. Units sasta mil rahe hain."
+        },
+        {
+          "i": 8,
+          "text": "Rupee cost averaging ne kaam kiya. Ab main guru hoon."
+        }
+      ],
+      "up": false,
+      "xlabel": "Months ->"
+    }
+  ],
+  "caption": "SIP ka dhairya sabse mushkil exam hai. Tag your SIP-wala dost.",
+  "hashtags": [
+    "#sip",
+    "#mutualfundsindia",
+    "#stockmarketindia",
+    "#financememes",
+    "#investing",
+    "#dalalstreet"
+  ],
+  "tags": {
+    "pillar": "market-humbling",
+    "format": "reel",
+    "lang": "hinglish"
+  },
+  "reel_hook": "SIP: the hardest exam nobody talks about"
+}

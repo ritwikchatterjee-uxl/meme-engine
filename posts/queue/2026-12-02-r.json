@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-02-r",
+  "kind": "reel",
+  "source_id": "2026-11-30-3",
+  "scheduled_utc": "2026-12-02T09:00:00Z",
+  "slides": [
+    {
+      "template": "quote",
+      "text": "CFA topics, explained as relationships",
+      "source": "swipe ->"
+    },
+    {
+      "template": "tweet",
+      "text": "Ethics: everyone says it's the easy one. It still breaks you on exam day."
+    },
+    {
+      "template": "tweet",
+      "text": "FRA: has too many rules, and keeps changing the standards on you."
+    },
+    {
+      "template": "tweet",
+      "text": "Derivatives: you never really understood them, and you're not sure they wanted to be understood."
+    },
+    {
+      "template": "tweet",
+      "text": "Quant: only shows up when it needs you to prove something."
+    }
+  ],
+  "caption": "Which topic is your toxic ex? Comment below.",
+  "hashtags": [
+    "#cfa",
+    "#cfalevel1",
+    "#frm",
+    "#castudents",
+    "#financememes",
+    "#financestudents"
+  ],
+  "tags": {
+    "pillar": "exam-pain",
+    "format": "reel",
+    "lang": "english"
+  },
+  "reel_hook": "CFA topics if they were people you dated"
+}
