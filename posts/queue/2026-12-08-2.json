@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-08-2",
+  "tags": {
+    "pillar": "work-life",
+    "format": "chart",
+    "lang": "hinglish"
+  },
+  "scheduled_utc": "2026-12-08T12:00:00Z",
+  "slides": [
+    {
+      "template": "chart",
+      "title": "Audit season mein meri neend",
+      "points": [
+        80,
+        70,
+        60,
+        45,
+        30,
+        20,
+        15,
+        50
+      ],
+      "notes": [
+        {
+          "i": 2,
+          "text": "Bas ye ek ledger"
+        },
+        {
+          "i": 5,
+          "text": "Tick mark karte karte subah ho gayi"
+        },
+        {
+          "i": 7,
+          "text": "Sign-off ho gaya. Ab 14 ghante soyenge."
+        }
+      ],
+      "up": false,
+      "xlabel": "Audit week ->"
+    }
+  ],
+  "caption": "Audit ke baad ka sleep debt kaun chukayega? Tag your audit team.",
+  "hashtags": [
+    "#articleship",
+    "#castudents",
+    "#caarticleship",
+    "#audit",
+    "#charteredaccountant",
+    "#financememes"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-11-3",
+  "tags": {
+    "pillar": "work-life",
+    "format": "carousel",
+    "lang": "english"
+  },
+  "scheduled_utc": "2026-12-11T15:00:00Z",
+  "slides": [
+    {
+      "template": "quote",
+      "text": "Excel errors, but they are your colleagues",
+      "source": "swipe ->"
+    },
+    {
+      "template": "tweet",
+      "text": "#REF!: The colleague who deleted the sheet you depended on and said 'it was unused'."
+    },
+    {
+      "template": "tweet",
+      "text": "#N/A: Never available, but always 'in the system'."
+    },
+    {
+      "template": "tweet",
+      "text": "#VALUE!: The intern who typed text in a number cell. Everyone remembers."
+    },
+    {
+      "template": "tweet",
+      "text": "#NAME?: The new joiner. Nobody knows who they are yet."
+    }
+  ],
+  "caption": "Which Excel error is your team lead? Comment below.",
+  "hashtags": [
+    "#excel",
+    "#analystlife",
+    "#corporatelife",
+    "#financememes",
+    "#investmentbanking",
+    "#exceltips"
+  ]
+}

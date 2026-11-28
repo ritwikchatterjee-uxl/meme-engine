@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-06-4",
+  "tags": {
+    "pillar": "exam-pain",
+    "format": "chart",
+    "lang": "hinglish"
+  },
+  "scheduled_utc": "2026-12-06T17:00:00Z",
+  "slides": [
+    {
+      "template": "chart",
+      "title": "CA exam se pehle: meri panic",
+      "points": [
+        5,
+        6,
+        8,
+        12,
+        20,
+        35,
+        60,
+        95
+      ],
+      "notes": [
+        {
+          "i": 0,
+          "text": "Abhi toh bahut time hai"
+        },
+        {
+          "i": 3,
+          "text": "Kal se pakka"
+        },
+        {
+          "i": 5,
+          "text": "Ye chapter skip karte hain"
+        },
+        {
+          "i": 7,
+          "text": "Sab kuch important lag raha hai"
+        }
+      ],
+      "up": false,
+      "xlabel": "Din bache ->"
+    }
+  ],
+  "caption": "Jan attempt wale, comment karo: kitne din bache?",
+  "hashtags": [
+    "#castudents",
+    "#cainter",
+    "#cafinal",
+    "#cajanuary",
+    "#financememes",
+    "#studymemes"
+  ]
+}

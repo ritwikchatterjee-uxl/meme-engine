@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-09-4",
+  "tags": {
+    "pillar": "jargon-as-life",
+    "format": "chart",
+    "lang": "english"
+  },
+  "scheduled_utc": "2026-12-09T17:00:00Z",
+  "slides": [
+    {
+      "template": "chart",
+      "title": "My gym attendance after paying the annual fee",
+      "points": [
+        90,
+        70,
+        40,
+        20,
+        10,
+        5,
+        3
+      ],
+      "notes": [
+        {
+          "i": 0,
+          "text": "New year, new me (paid upfront)"
+        },
+        {
+          "i": 3,
+          "text": "Sunk cost is not going to the gym either"
+        },
+        {
+          "i": 6,
+          "text": "Membership auto-renews. Attendance doesn't."
+        }
+      ],
+      "up": false,
+      "xlabel": "Weeks ->"
+    }
+  ],
+  "caption": "Sunk cost fallacy, paid in advance. Tag your gym buddy.",
+  "hashtags": [
+    "#sunkcost",
+    "#economicsmemes",
+    "#financememes",
+    "#financestudents",
+    "#behavioralfinance"
+  ]
+}

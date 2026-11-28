@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-07-2",
+  "tags": {
+    "pillar": "exam-pain",
+    "format": "tweet",
+    "lang": "english"
+  },
+  "scheduled_utc": "2026-12-07T12:00:00Z",
+  "slides": [
+    {
+      "template": "tweet",
+      "text": "FRM Part 2 me: 'I understand VaR.'\nThe exam: 'Compute expected shortfall for a fat-tailed distribution.'\nMe: 'Left tail risk is now my entire personality.'"
+    }
+  ],
+  "caption": "Tag your fat-tail friend.",
+  "hashtags": [
+    "#frm",
+    "#frmpart2",
+    "#riskmanagement",
+    "#financememes",
+    "#financestudents"
+  ]
+}

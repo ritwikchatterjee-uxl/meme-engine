@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-11-1",
+  "tags": {
+    "pillar": "market-humbling",
+    "format": "terminal",
+    "lang": "hinglish"
+  },
+  "scheduled_utc": "2026-12-11T07:00:00Z",
+  "slides": [
+    {
+      "template": "terminal",
+      "title": "Chai Tapri  |  LIVE",
+      "rows": [
+        {
+          "name": "Chai",
+          "value": "Only stable asset in the market",
+          "chg": 0.0
+        },
+        {
+          "name": "Uncle ki 'pakki khabar'",
+          "value": "Unaudited, as always",
+          "chg": 65.0
+        },
+        {
+          "name": "Telegram group subscribers",
+          "value": "Growing. Returns, not so much.",
+          "chg": 120.0
+        },
+        {
+          "name": "Mera conviction",
+          "value": "Gaps down on contact with reality",
+          "chg": -35.0
+        }
+      ],
+      "footer": "Analyst note: free advice is priced correctly at zero."
+    }
+  ],
+  "caption": "Tapri pe milne wale experts se bachke. Tag your tapri analyst.",
+  "hashtags": [
+    "#dalalstreet",
+    "#stockmarketindia",
+    "#tradingmemes",
+    "#financememes",
+    "#investing"
+  ]
+}

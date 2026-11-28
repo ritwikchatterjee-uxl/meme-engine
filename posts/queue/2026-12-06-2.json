@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-06-2",
+  "tags": {
+    "pillar": "work-life",
+    "format": "versus",
+    "lang": "english"
+  },
+  "scheduled_utc": "2026-12-06T12:00:00Z",
+  "slides": [
+    {
+      "template": "versus",
+      "top_label": "What I said in the interview",
+      "top": "Proficient in advanced Excel",
+      "bottom_label": "What I actually do",
+      "bottom": "Google 'VLOOKUP not working' every time. Then use INDEX-MATCH to feel superior."
+    }
+  ],
+  "caption": "Tag the analyst who still Googles VLOOKUP.",
+  "hashtags": [
+    "#excel",
+    "#analystlife",
+    "#financememes",
+    "#corporatelife",
+    "#investmentbanking"
+  ]
+}
