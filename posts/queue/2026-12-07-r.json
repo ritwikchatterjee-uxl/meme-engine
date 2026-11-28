@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-07-r",
+  "kind": "reel",
+  "source_id": "2026-12-05-3",
+  "scheduled_utc": "2026-12-07T09:00:00Z",
+  "slides": [
+    {
+      "template": "quote",
+      "text": "Stages of grief, mock exam score edition",
+      "source": "swipe ->"
+    },
+    {
+      "template": "tweet",
+      "text": "Denial: 'Must have been a bad set of questions.'"
+    },
+    {
+      "template": "tweet",
+      "text": "Anger: 'The vignettes were 14 lines long.'"
+    },
+    {
+      "template": "tweet",
+      "text": "Bargaining: 'If I cross 70% on the next mock, I'll start the readings in order.'"
+    },
+    {
+      "template": "tweet",
+      "text": "Acceptance: 'Fine. One more video, then I'll attempt the next mock.'"
+    }
+  ],
+  "caption": "Which stage are you at right now? Tag your mock-score support group.",
+  "hashtags": [
+    "#cfa",
+    "#cfalevel1",
+    "#cfalevel2",
+    "#frm",
+    "#financememes",
+    "#studymemes"
+  ],
+  "tags": {
+    "pillar": "exam-pain",
+    "format": "reel",
+    "lang": "english"
+  },
+  "reel_hook": "Every mock exam result, ever"
+}
