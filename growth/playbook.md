@@ -32,9 +32,10 @@ Start with the inspiration pages the owner named: **@volateality** and **@wallst
 - Write the final list below so the weekly run can use it.
 
 Target pages (followed from the page account on 2026-11-28; activity checked the same day):
-- **Active, comment here:** @wallstbets (561k), @volateality (53k), @commercian.life (155k, Indian commerce/CA), @missnasdaq (2.6k), @overheardwealthmgmt (12k), @soseconomics (114k, posts every few weeks)
+- **Active, comment here:** @wallstbets (561k), @volateality (53k), @commercian.life (155k, Indian commerce/CA), @overheardwealthmgmt (12k), @soseconomics (114k, posts every few weeks)
 - **Indian, smaller, worth engaging:** @ca_memes_vala_0 (12k), @ca.memes_ (11k), @stockmarket.memesindia (2k), @sharemarketmemes (1.2k), @just.some.cfa.memes (0.7k)
 - **Followed for topic signal, but dormant (don't spend comment time):** @terribletrader, @entreprenewer, @econ_memess, @daytradingmemes_, @dankibmemes, @capratecraig, @accounting_memes, @realassetzz, @immo_memes, @forexmemeboi, @financememes0, @investment_banking_memes
+- Checked 2026-12-01: skip @missnasdaq (recent posts are political). @commercian.life posts every few days, @volateality and @wallstbets roughly daily or slower, so open their profiles directly; the Following feed is mostly news outlets. @thebetterbull and @bloombergbusiness are worth adding: frequent posts with few comments.
 - Skip comment threads that turn political (e.g. country-economy news posts on @volateality), whatever the post itself is about.
 - Gap worth noting: very few *active* Indian finance meme pages exist. That's the opening for this page.
 
