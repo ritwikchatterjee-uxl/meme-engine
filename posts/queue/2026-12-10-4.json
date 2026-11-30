@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-10-4",
+  "tags": {
+    "pillar": "exam-pain",
+    "format": "chart",
+    "lang": "english"
+  },
+  "scheduled_utc": "2026-12-10T17:00:00Z",
+  "slides": [
+    {
+      "template": "chart",
+      "title": "Mock exam day: my confidence over 3 hours",
+      "points": [
+        80,
+        75,
+        70,
+        50,
+        60,
+        40,
+        25,
+        30
+      ],
+      "notes": [
+        {
+          "i": 2,
+          "text": "Q12: wait, what?"
+        },
+        {
+          "i": 5,
+          "text": "Flagging every question for 'later'"
+        },
+        {
+          "i": 7,
+          "text": "5 minutes left: guess C for the last 20"
+        }
+      ],
+      "up": false,
+      "xlabel": "Time elapsed ->"
+    }
+  ],
+  "caption": "Everyone has a 'guess C' strategy. Tag yours.",
+  "hashtags": [
+    "#cfa",
+    "#cfalevel1",
+    "#frm",
+    "#studymemes",
+    "#financememes",
+    "#financestudents"
+  ]
+}

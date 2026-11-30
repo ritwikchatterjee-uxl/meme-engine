@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-10-2",
+  "tags": {
+    "pillar": "work-life",
+    "format": "tweet",
+    "lang": "english"
+  },
+  "scheduled_utc": "2026-12-10T12:00:00Z",
+  "slides": [
+    {
+      "template": "tweet",
+      "text": "Manager: 'Can you quickly tweak the model?'\nThe model: 14 tabs, 3 circular references, and a cell labelled 'DO NOT TOUCH'."
+    }
+  ],
+  "caption": "Tag the analyst who inherited this model.",
+  "hashtags": [
+    "#excel",
+    "#financialmodeling",
+    "#analystlife",
+    "#investmentbanking",
+    "#financememes"
+  ]
+}

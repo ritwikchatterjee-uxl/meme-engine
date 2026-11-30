@@ -61,4 +61,7 @@ The voice is a tired but witty finance student or analyst. It mixes English and 
 - Never use auto-follow, auto-like, auto-comment, auto-DM, or follow/unfollow. They get accounts banned.
 
 ## Learnings log (the weekly agent appends here; newest first)
+- 2026-11-28 (week-2 plan, 5-11 Dec): Still no usable data: 2 posts live, all metrics 0, 0 followers (insights likely not yet pulled). Treating everything as a weak signal; keeping the full pillar/format mix, no cadence change (stay at 4/day).
+- 2026-11-28: Mix for 5-11 Dec: exam-pain 9, market-humbling 7, jargon 5, work-life 5, topical 2 (wedding season, advance tax 15 Dec). 4 carousels at 20:30 IST. Experiments (~20%): "expiry day characters" and "Excel errors as colleagues" carousels, a "mock scores" terminal.
+- 2026-11-28: Terminal template titles clip beyond ~24 chars with the "| LIVE" suffix; keep them short.
 - 2026-11-28: Page launched. There's no data yet. Hypothesis: `chart` and exam-pain carousels will lead on saves and shares.

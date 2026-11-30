@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-08-4",
+  "tags": {
+    "pillar": "exam-pain",
+    "format": "terminal",
+    "lang": "english"
+  },
+  "scheduled_utc": "2026-12-08T17:00:00Z",
+  "slides": [
+    {
+      "template": "terminal",
+      "title": "Mock Scores  |  LIVE",
+      "rows": [
+        {
+          "name": "Mock 1",
+          "value": "54% (just a baseline)",
+          "chg": 0.0
+        },
+        {
+          "name": "Mock 2",
+          "value": "58% (momentum)",
+          "chg": 7.4
+        },
+        {
+          "name": "Mock 3",
+          "value": "51% (outlier)",
+          "chg": -12.1
+        },
+        {
+          "name": "Mock 4",
+          "value": "Not attempted (risk-off)",
+          "chg": -100.0
+        }
+      ],
+      "footer": "Analyst note: every bad mock is an outlier. Every good one is the trend."
+    }
+  ],
+  "caption": "Selective data interpretation is a skill. Tag your mock-score analyst.",
+  "hashtags": [
+    "#cfa",
+    "#cfalevel1",
+    "#frm",
+    "#castudents",
+    "#financememes",
+    "#studymemes"
+  ]
+}

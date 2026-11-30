@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-05-4",
+  "tags": {
+    "pillar": "topical",
+    "format": "terminal",
+    "lang": "hinglish"
+  },
+  "scheduled_utc": "2026-12-05T17:00:00Z",
+  "slides": [
+    {
+      "template": "terminal",
+      "title": "Wedding Season  |  LIVE",
+      "rows": [
+        {
+          "name": "Shaadi invites",
+          "value": "Oversubscribed",
+          "chg": 240.0
+        },
+        {
+          "name": "Shagun envelope",
+          "value": "Inflation-linked, never rolled back",
+          "chg": 11.0
+        },
+        {
+          "name": "Free time to study",
+          "value": "Delisted till February",
+          "chg": -100.0
+        },
+        {
+          "name": "Rishtedar: 'CA kab hoga?'",
+          "value": "Volume at all-time high",
+          "chg": 900.0
+        }
+      ],
+      "footer": "Analyst note: lock-in period for studying extended indefinitely."
+    }
+  ],
+  "caption": "Shaadi season mein syllabus ka mark-to-market. Tag the cousin whose wedding ate your prep.",
+  "hashtags": [
+    "#weddingseason",
+    "#castudents",
+    "#cfa",
+    "#financememes",
+    "#desimemes"
+  ]
+}

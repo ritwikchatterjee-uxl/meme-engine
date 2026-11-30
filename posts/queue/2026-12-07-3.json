@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-07-3",
+  "tags": {
+    "pillar": "jargon-as-life",
+    "format": "carousel",
+    "lang": "hinglish"
+  },
+  "scheduled_utc": "2026-12-07T15:00:00Z",
+  "slides": [
+    {
+      "template": "quote",
+      "text": "Indian household ki balance sheet",
+      "source": "swipe ->"
+    },
+    {
+      "template": "tweet",
+      "text": "Assets: Gold in the locker. Never marked to market. Valuation only revealed at weddings."
+    },
+    {
+      "template": "tweet",
+      "text": "Assets: FD, Papa ka favourite. Duration risk? 'Kya hota hai woh?'"
+    },
+    {
+      "template": "tweet",
+      "text": "Assets: Zameen. 'Kabhi nahi girti.' (Sample size: 1 uncle.)"
+    },
+    {
+      "template": "tweet",
+      "text": "Contingent liability: Rishtedar ka 'beta, ek chhota sa kaam tha.'"
+    }
+  ],
+  "caption": "Apne ghar ki balance sheet mein sabse bada liability kya hai? Comment karo.",
+  "hashtags": [
+    "#indianfamily",
+    "#desimemes",
+    "#financememes",
+    "#financestudents",
+    "#castudents",
+    "#economicsmemes"
+  ]
+}

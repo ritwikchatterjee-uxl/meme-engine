@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-10-3",
+  "tags": {
+    "pillar": "market-humbling",
+    "format": "versus",
+    "lang": "english"
+  },
+  "scheduled_utc": "2026-12-10T15:00:00Z",
+  "slides": [
+    {
+      "template": "versus",
+      "top_label": "Me explaining diversification",
+      "top": "Never put all your eggs in one basket.",
+      "bottom_label": "My actual portfolio",
+      "bottom": "Seven stocks, one sector, correlation 0.95."
+    }
+  ],
+  "caption": "Correlation goes to 1 when you need it least. Tag a diversified friend.",
+  "hashtags": [
+    "#diversification",
+    "#investing",
+    "#stockmarketindia",
+    "#cfa",
+    "#financememes"
+  ]
+}

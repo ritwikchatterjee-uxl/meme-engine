@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-11-4",
+  "tags": {
+    "pillar": "jargon-as-life",
+    "format": "quote",
+    "lang": "english"
+  },
+  "scheduled_utc": "2026-12-11T17:00:00Z",
+  "slides": [
+    {
+      "template": "quote",
+      "text": "The risk-free rate exists only in textbooks. In real life, even lending Rs 500 to a friend carries default risk.",
+      "source": "Fixed Income, Chapter 1, loosely"
+    }
+  ],
+  "caption": "Credit risk, desi edition. Tag your borrower.",
+  "hashtags": [
+    "#fixedincome",
+    "#cfa",
+    "#financememes",
+    "#economicsmemes",
+    "#financestudents"
+  ]
+}
