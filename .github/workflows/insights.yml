@@ -4,7 +4,7 @@ on:
     - cron: "0 20 * * *"   # daily, 01:30 IST
   workflow_dispatch:
 permissions: { contents: write }
-concurrency: { group: publish, cancel-in-progress: false }
+concurrency: { group: insights, cancel-in-progress: false }
 jobs:
   insights:
     runs-on: ubuntu-latest
