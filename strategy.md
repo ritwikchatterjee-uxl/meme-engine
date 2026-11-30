@@ -39,6 +39,16 @@ The voice is a tired but witty finance student or analyst. It mixes English and 
 - **Plus 1 Reel a day at 14:30 IST (09:00 UTC), started 2026-11-29.** Each Reel re-cuts an already-approved meme from an earlier day as a 9:16 video (`scripts/make_reels.py`, `scripts/reel.py`), with a short `reel_hook` line on top. Why: at 0 followers, feed posts reach almost nobody, and Reels are the surface Instagram shows to non-followers. Pick the source by best (shares + saved) / reach once there's data; until then, carousels and charts first.
 - Later: daily Stories resharing the best post (the API supports Stories), and original Reels (not re-cuts) once re-cuts show which topics travel.
 
+## Trend structures (added 2026-12-01, the owner's request)
+Borrow a trend's *structure* when it helps reach, and rebuild it with our own templates. Never use its images, clips, character art or audio (red line 5).
+- Limit: 2-4 posts a week, and only where the finance joke works for someone who has never seen the trend. Tag them `"trend": "<name>"` inside `tags`.
+- Never use trends built on politics, religion, tragedies, or real people's private lives.
+- Trends go stale within about 2 weeks. Drop any older than that.
+- Reels: the trend's structure can go in `reel_hook`. Reels stay silent re-cuts; trending audio isn't supported by this pipeline.
+- Live list (the owner or a chat session updates it; the weekly run only reads it):
+  - Evergreen: POV one-liner; "They don't know..."; overheard client/advisor dialogue; starter pack as a list.
+  - "Jason Duval method" (seen 2026-11-25 onward, stale by about 2026-12-12): someone talks at length, the reply is one flat word ("ok", "yeah"). `versus` template.
+
 ## Captions and hashtags
 - Captions: 1–2 lines with a hook or question that invites comments ("Tag the friend who..."). Add the 3–6 word Hinglish punchline where it fits.
 - Hashtags: 5–8 per post, mixing niche (#cfalevel1 #frm #castudents #cainter) with mid-size tags (#stockmarketindia #financememes #dalalstreet). No banned or spammy tags. The weekly run rotates them.
