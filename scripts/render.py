@@ -5,6 +5,7 @@ Templates (each slide has a "template" key, or inherits the post's):
   versus    {"top_label","top","bottom_label","bottom"}        two-panel contrast
   chart     {"title","points":[..numbers..],"notes":[{"i":idx,"text":".."}],"up":bool}
   terminal  {"title","rows":[{"name":"..","value":"..","chg":-4.2}],"footer":".."}
+  meme      {"text","image":"posts/assets/x.jpg"}             our joke above an owner-supplied image
   quote     {"text","source"}                                  big statement / textbook-style
 
 Usage: python scripts/render.py            # render specs missing images
@@ -13,7 +14,7 @@ Usage: python scripts/render.py            # render specs missing images
 """
 import json, sys, hashlib
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 ROOT = Path(__file__).resolve().parent.parent
 CFG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
@@ -207,7 +208,20 @@ def t_quote(s):
     return img
 
 
-TEMPLATES = {"tweet": t_tweet, "versus": t_versus, "chart": t_chart, "terminal": t_terminal, "quote": t_quote}
+def t_meme(s):
+    img, d = base()
+    f, lines, size = fit_text(d, s["text"], "sans", W - 120, 300, start=64, weight=700)
+    y = 60
+    draw_lines(d, lines, f, size, 60, y, T["text"])
+    top = int(y + len(lines) * size * 1.25 + 40)
+    pic = ImageOps.exif_transpose(Image.open(ROOT / s["image"])).convert("RGB")
+    pic = ImageOps.contain(pic, (W - 80, H - top - 120))
+    img.paste(pic, ((W - pic.width) // 2, top + (H - top - 120 - pic.height) // 2))
+    footer(d)
+    return img
+
+
+TEMPLATES = {"meme": t_meme, "tweet": t_tweet, "versus": t_versus, "chart": t_chart, "terminal": t_terminal, "quote": t_quote}
 
 
 def image_name(spec, n):

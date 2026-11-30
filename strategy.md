@@ -40,7 +40,7 @@ The voice is a tired but witty finance student or analyst. It mixes English and 
 - Later: daily Stories resharing the best post (the API supports Stories), and original Reels (not re-cuts) once re-cuts show which topics travel.
 
 ## Trend structures (added 2026-12-01, the owner's request)
-Borrow a trend's *structure* when it helps reach, and rebuild it with our own templates. Never use its images, clips, character art or audio (red line 5).
+Borrow a trend's *structure* when it helps reach, and rebuild it with our own templates. Its images only under red line 5; never its clips or audio in the automated pipeline.
 - Limit: 2-4 posts a week, and only where the finance joke works for someone who has never seen the trend. Tag them `"trend": "<name>"` inside `tags`.
 - Never use trends built on politics, religion, tragedies, or real people's private lives.
 - Trends go stale within about 2 weeks. Drop any older than that.
@@ -48,6 +48,11 @@ Borrow a trend's *structure* when it helps reach, and rebuild it with our own te
 - Live list (the owner or a chat session updates it; the weekly run only reads it):
   - Evergreen: POV one-liner; "They don't know..."; overheard client/advisor dialogue; starter pack as a list.
   - "Jason Duval method" (seen 2026-11-25 onward, stale by about 2026-12-12): someone talks at length, the reply is one flat word ("ok", "yeah"). `versus` template.
+
+## Reels posted by hand (added 2026-12-01)
+The owner posts 1-2 Reels a week by hand, adding trending audio in the Instagram app. Do not re-cut the sources below. The pipeline doesn't track these Reels.
+- Fri Dec 4: source 2026-12-03-t. Mon Dec 7: source 2026-12-06-t.
+- Each weekly run picks 2 published, not-yet-re-cut sources for the week after next, adds them here, and lists hooks and captions in the PR. The videos are built afterwards, on the owner's PC.
 
 ## Captions and hashtags
 - Captions: 1–2 lines with a hook or question that invites comments ("Tag the friend who..."). Add the 3–6 word Hinglish punchline where it fits.
@@ -58,7 +63,7 @@ Borrow a trend's *structure* when it helps reach, and rebuild it with our own te
 2. No politics or religion. Budget-day jokes stay about personal finance pain, never about parties or politicians.
 3. No competitor jabs. Never mock specific coaching institutes, faculty or exam bodies (CFA Institute, GARP, ICAI) by name. Jokes about the exams themselves are fine.
 4. Defamation guard. Public figures may appear only through their actual, real public statements. Never invent quotes. No private individuals.
-5. No real brand logos or copyrighted meme images. All visuals are our own templates.
+5. No real brand logos. Meme images (owner's decision, 2026-12-01): allowed only when the owner has put the file in `posts/assets/`, used with the `meme` template, at most 2 a week, always with our own joke text on top. The agent never downloads or screenshots images itself. Never: another page's finished meme, watermarks, politicians, private individuals, AI-made faces of real people, or an image implying a person or brand endorses us. If Instagram removes one or sends a copyright notice, stop using images and tell the owner.
 6. If the page later becomes a soft funnel, every promotional post must carry a clear "#ad" / "Collab" disclosure (ASCI rules).
 
 ## Growth playbook (organic only, no bots)

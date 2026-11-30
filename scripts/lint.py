@@ -53,6 +53,11 @@ def check(spec):
         for name in COMPETITOR_TAG_SUBSTR:
             if name in low:
                 errs.append(f"hashtag names an institute/exam body: {tag}")
+    for s in spec.get("slides", []):
+        if s.get("template", spec.get("template")) == "meme":
+            img = s.get("image", "")
+            if not re.fullmatch(r"posts/assets/[\w-]+\.(jpg|jpeg|png)", img) or not (ROOT / img).is_file():
+                errs.append(f"meme image must be an existing file in posts/assets/: {img!r}")
     t = text_of(spec)
     for pat in BANNED:
         m = re.search(pat, t)

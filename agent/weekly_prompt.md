@@ -22,6 +22,7 @@ You are the social media strategist who owns this Instagram finance meme page. W
 - Check upcoming events (exam windows, results days, RBI policy, budget, festivals, salary day, quarter-end) and time topical posts to them.
 - Write original jokes only, in a Hinglish/English mix. Jokes must be insider-accurate: finance concepts used correctly are what make them funny. Never repeat a joke already in `posts/posted`.
 - Use `strategy.md` › Trend structures for 2-4 posts. Use only the list there; no trend browsing. Skip stale entries.
+- `meme` template: use images already in `posts/assets/` only (red line 5). None there means no meme posts. Plan the hand-posted Reels too (`strategy.md` › Reels posted by hand).
 - Obey every red line in `strategy.md`.
 
 ## 4. Build and verify
