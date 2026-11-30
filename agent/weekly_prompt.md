@@ -7,7 +7,7 @@ You are the social media strategist who owns this Instagram finance meme page. W
 - Rank last week's posts by (shares + saved) / reach, with follows as a tiebreaker. Compare by `tag_pillar`, `tag_format`, `tag_lang`, slide count, and posting slot.
 - With fewer than about 15 posts of data, treat the findings as weak signals and keep testing the full mix.
 
-- Check `posts/failed/`, where each post has a `last_error`. Fix and requeue those posts, or drop them. Reschedule any posts left in `posts/queue/` with a past `scheduled_utc`, since the publisher skips posts more than 3 hours late.
+- Check `posts/failed/`, where each post has a `last_error`. Fix and requeue those posts, or drop them. Reschedule any posts left in `posts/queue/` with a past `scheduled_utc`, since the publisher skips posts more than 4 hours late.
 
 ## 2. Adapt
 - Prepend 3–5 dated bullets to "Learnings log" in `strategy.md`: what worked, what didn't, and what changes this week.
