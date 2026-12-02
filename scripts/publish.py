@@ -123,13 +123,25 @@ def publish(spec, uid, dry=False):
 
 def reschedule_stale(now, write=True):
     """Move posts more than STALE_HOURS late to the next free 10:30 IST slot instead of dropping them.
-    Records the original slot in missed_utc so the health check and the weekly run can report it."""
+    missed_utc keeps the first original slot; moved_utc is stamped on every move (the health check uses it).
+    Date-bound posts (pillar "topical", or "dated": true) would say the wrong date later, so they go to
+    posts/failed/ instead; the weekly run fixes or drops them."""
     specs = [(p, json.loads(p.read_text(encoding="utf-8"))) for p in sorted((ROOT / "posts" / "queue").glob("*.json"))]
     taken = {s["scheduled_utc"] for _, s in specs}
     moved = []
     for p, spec in sorted(specs, key=lambda x: x[1]["scheduled_utc"]):
         when = datetime.fromisoformat(spec["scheduled_utc"].replace("Z", "+00:00"))
         if (now - when).total_seconds() <= STALE_HOURS * 3600:
+            continue
+        if spec.get("dated") or spec.get("tags", {}).get("pillar") == "topical":
+            spec["missed_utc"] = spec["scheduled_utc"]
+            spec["last_error"] = f"missed dated slot {spec['scheduled_utc']}; not moved, the date in it would be wrong"
+            print("missed dated post -> failed:", spec["id"], flush=True)
+            if write:
+                (ROOT / "posts" / "failed").mkdir(exist_ok=True)
+                (ROOT / "posts" / "failed" / p.name).write_text(json.dumps(spec, indent=2, ensure_ascii=False), encoding="utf-8")
+                p.unlink()
+            moved.append(spec["id"])
             continue
         day = now.replace(hour=CATCHUP_UTC[0], minute=CATCHUP_UTC[1], second=0, microsecond=0)
         while day <= now + timedelta(minutes=10) or day.strftime("%Y-%m-%dT%H:%M:%SZ") in taken:
@@ -138,6 +150,7 @@ def reschedule_stale(now, write=True):
         taken.add(new)
         spec.setdefault("missed_utc", spec["scheduled_utc"])
         spec["scheduled_utc"] = new
+        spec["moved_utc"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
         print("rescheduled missed", spec["id"], spec["missed_utc"], "->", new, flush=True)
         if write:
             p.write_text(json.dumps(spec, indent=2, ensure_ascii=False), encoding="utf-8")

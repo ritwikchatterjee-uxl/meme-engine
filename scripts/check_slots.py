@@ -1,7 +1,7 @@
 """Fail (red workflow + GitHub email) if a slot was missed in the last day, or a post landed in posts/failed/.
 
 A missed post is moved to a 10:30 IST catch-up slot by the publisher and keeps its original slot in
-missed_utc. A post still sitting in the queue more than STALE_HOURS late means the publisher hasn't
+missed_utc, with moved_utc stamped on every move. A post still sitting in the queue more than STALE_HOURS late means the publisher hasn't
 run at all, i.e. the cron-job.org trigger (SETUP.md) has stopped.
 """
 import json, sys
@@ -25,7 +25,7 @@ for p in sorted((ROOT / "posts" / "queue").glob("*.json")):
 for folder in ("queue", "posted"):
     for p in sorted((ROOT / "posts" / folder).glob("*.json")):
         d = json.loads(p.read_text(encoding="utf-8"))
-        if d.get("missed_utc") and ts(d["missed_utc"]) > now - timedelta(hours=24):
+        if d.get("moved_utc") and ts(d["moved_utc"]) > now - timedelta(hours=24):
             bad.append(f"missed slot: {d['id']} ({d['missed_utc']}), moved to {d['scheduled_utc']}")
 for p in sorted((ROOT / "posts" / "failed").glob("*.json")):
     bad.append(f"failed post: {p.stem}")

@@ -7,7 +7,7 @@ You are the social media strategist who owns this Instagram finance meme page. W
 - Rank last week's posts by (shares + saved) / reach, with follows as a tiebreaker. Compare by `tag_pillar`, `tag_format`, `tag_lang`, slide count, and posting slot.
 - With fewer than about 15 posts of data, treat the findings as weak signals and keep testing the full mix.
 
-- Check `posts/failed/`, where each post has a `last_error`. Fix and requeue those posts, or drop them. The publisher moves any post more than 4 hours late to the next free 10:30 IST (05:00 UTC) catch-up slot and keeps its original slot in `missed_utc`. Run `grep -l missed_utc posts/queue/*.json posts/posted/*.json` and list every hit in the PR summary under "Missed slots" (or write "Missed slots: none" only if the grep finds nothing). Never plan new posts at 10:30 IST; that slot is reserved for catch-ups.
+- Check `posts/failed/`, where each post has a `last_error`. Fix and requeue those posts, or drop them. The publisher moves any post more than 4 hours late to the next free 10:30 IST (05:00 UTC) catch-up slot and keeps its original slot in `missed_utc`. Run `grep -l missed_utc posts/queue/*.json posts/posted/*.json` and list every hit in the PR summary under "Missed slots" (or write "Missed slots: none" only if the grep finds nothing). Missed date-bound posts (pillar `topical`, or `"dated": true`) are not moved; they land in `posts/failed/` with a `last_error` saying so. Rewrite them for a new date or drop them. Set `"dated": true` on any non-topical spec whose text names a date or day. Never plan new posts at 10:30 IST; that slot is reserved for catch-ups.
 
 ## 2. Adapt
 - Prepend 3–5 dated bullets to "Learnings log" in `strategy.md`: what worked, what didn't, and what changes this week.

@@ -39,7 +39,7 @@ GitHub's schedule stays as a backup.
    - Advanced > Request method: POST. Headers: `Authorization: Bearer <token>`,
      `Accept: application/vnd.github+json`, `Content-Type: application/json`. Body: `{"ref":"main"}`
    - Treat 204 as success; turn on failure notifications.
-3. Optional second job, once a day at 09:00 IST (03:30 UTC), same headers and body, URL ending `health-check.yml/dispatches`.
+3. Second job (needed: GitHub's own daily health-check schedule has fired ~18 h late): once a day at 09:00 IST (03:30 UTC), same headers and body, URL ending `health-check.yml/dispatches`.
 
 Missed posts: anything more than 4 h late moves to the next free 10:30 IST slot (`missed_utc` keeps the
-original), and the health check goes red for 24 h. A post still queued 4 h late means the trigger is down.
+original), and the health check goes red for 24 h. Date-bound posts (pillar `topical` or `"dated": true`) go to posts/failed/ instead. A post still queued 4 h late means the trigger is down.
