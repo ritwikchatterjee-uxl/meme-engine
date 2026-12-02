@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-15-2",
+  "tags": {
+    "pillar": "work-life",
+    "format": "chart",
+    "lang": "hinglish"
+  },
+  "scheduled_utc": "2026-12-15T12:00:00Z",
+  "slides": [
+    {
+      "template": "chart",
+      "title": "Mera account balance, salary se 30 din",
+      "points": [
+        100,
+        70,
+        55,
+        40,
+        25,
+        12,
+        6
+      ],
+      "notes": [
+        {
+          "i": 0,
+          "text": "Salary credited"
+        },
+        {
+          "i": 1,
+          "text": "EMI + SIP auto-debit"
+        },
+        {
+          "i": 3,
+          "text": "Zomato 'sirf ek baar'"
+        },
+        {
+          "i": 6,
+          "text": "Day 28: Rs 340"
+        }
+      ],
+      "up": false,
+      "xlabel": "Days since salary ->"
+    }
+  ],
+  "caption": "Tag the friend whose salary lasts 9 days.",
+  "hashtags": [
+    "#salaryday",
+    "#personalfinance",
+    "#millennialmoney",
+    "#financememes",
+    "#analystlife",
+    "#corporatelife"
+  ]
+}

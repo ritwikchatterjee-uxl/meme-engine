@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-17-1",
+  "tags": {
+    "pillar": "exam-pain",
+    "format": "terminal",
+    "lang": "english"
+  },
+  "scheduled_utc": "2026-12-17T07:00:00Z",
+  "slides": [
+    {
+      "template": "terminal",
+      "title": "Exam Week  |  LIVE",
+      "rows": [
+        {
+          "name": "Confidence",
+          "value": "Opened strong. Bearish since.",
+          "chg": -45.0
+        },
+        {
+          "name": "Coffee",
+          "value": "Open interest rising",
+          "chg": 120.0
+        },
+        {
+          "name": "Sleep",
+          "value": "Illiquid. Thin volumes.",
+          "chg": -70.0
+        },
+        {
+          "name": "Hours studied (claimed)",
+          "value": "Unaudited",
+          "chg": 65.0
+        }
+      ],
+      "footer": "Analyst note: short on sleep, long on coffee, still short on alpha."
+    }
+  ],
+  "caption": "Exam week in one terminal. Tag the one running on coffee.",
+  "hashtags": [
+    "#cfa",
+    "#frm",
+    "#castudents",
+    "#examweek",
+    "#financememes",
+    "#studymemes"
+  ]
+}

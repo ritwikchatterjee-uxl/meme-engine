@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-12-2",
+  "tags": {
+    "pillar": "work-life",
+    "format": "terminal",
+    "lang": "english"
+  },
+  "scheduled_utc": "2026-12-12T12:00:00Z",
+  "slides": [
+    {
+      "template": "terminal",
+      "title": "Year-End Close  |  LIVE",
+      "rows": [
+        {
+          "name": "Rounding difference",
+          "value": "Rs 1. Found after 6 hours.",
+          "chg": 100.0
+        },
+        {
+          "name": "Unreconciled entries",
+          "value": "Down to one. It's a sign error.",
+          "chg": -96.0
+        },
+        {
+          "name": "'Quick tie-out'",
+          "value": "Started 4 PM. Still going.",
+          "chg": 250.0
+        },
+        {
+          "name": "Team morale",
+          "value": "Closed at a loss",
+          "chg": -40.0
+        }
+      ],
+      "footer": "Analyst note: the books balance. Nobody else does."
+    }
+  ],
+  "caption": "Every accountant has hunted a Rs 1 difference. Tag the one in your team.",
+  "hashtags": [
+    "#accounting",
+    "#chartedaccountant",
+    "#audit",
+    "#financememes",
+    "#analystlife",
+    "#corporatelife"
+  ]
+}

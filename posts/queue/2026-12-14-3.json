@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-14-3",
+  "tags": {
+    "pillar": "market-humbling",
+    "format": "carousel",
+    "lang": "hinglish"
+  },
+  "scheduled_utc": "2026-12-14T15:00:00Z",
+  "slides": [
+    {
+      "template": "quote",
+      "text": "Dalal Street ki kahavatein, bina filter ke",
+      "source": "swipe ->"
+    },
+    {
+      "template": "tweet",
+      "text": "'Buy low, sell high.' Easy. Bas low aur high kab tha, ye Tuesday ko pata chalta hai."
+    },
+    {
+      "template": "tweet",
+      "text": "'Trend is your friend.' Friend jo exactly tab saath chhodta hai jab tum position le lete ho."
+    },
+    {
+      "template": "tweet",
+      "text": "'Don't catch a falling knife.' Maine catch kar liya. Ab hospital ka bill bhi mera hai."
+    },
+    {
+      "template": "tweet",
+      "text": "'Diversify karo.' 5 mutual funds. Sabme wahi same 10 stocks."
+    }
+  ],
+  "caption": "Kaunsi kahavat tumhe sabse zyada lagi? Tag a friend.",
+  "hashtags": [
+    "#dalalstreet",
+    "#stockmarketindia",
+    "#tradingmemes",
+    "#mutualfunds",
+    "#financememes",
+    "#investing"
+  ]
+}

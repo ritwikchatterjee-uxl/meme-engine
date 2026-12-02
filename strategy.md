@@ -52,6 +52,7 @@ Borrow a trend's *structure* when it helps reach, and rebuild it with our own te
 ## Reels posted by hand (added 2026-12-01)
 The owner posts 1-2 Reels a week by hand, adding trending audio in the Instagram app. Do not re-cut the sources below. The pipeline doesn't track these Reels.
 - Fri Dec 4: source 2026-12-03-t. Mon Dec 7: source 2026-12-06-t.
+- Fri Dec 18: source 2026-11-30-2. Mon Dec 21: source 2026-12-01-1.
 - Each weekly run picks 2 published, not-yet-re-cut sources for the week after next, adds them here, and lists hooks and captions in the PR. The videos are built afterwards, on the owner's PC.
 
 ## Captions and hashtags
@@ -76,6 +77,10 @@ The owner posts 1-2 Reels a week by hand, adding trending audio in the Instagram
 - Never use auto-follow, auto-like, auto-comment, auto-DM, or follow/unfollow. They get accounts banned.
 
 ## Learnings log (the weekly agent appends here; newest first)
+- 2026-12-02 (week-3 plan, 12-18 Dec): Still too little data to rank: 8 posts live, reach 0-3 per post, 4 followers (up from 0), 0 shares/saves. Only signal: the two 27 Nov chart and carousel posts got reach 2 each (best so far); treating it as noise. No cadence change (stay at 4/day + 1 Reel).
+- 2026-12-02: Mix for 12-18 Dec: exam-pain 9, market-humbling 5, jargon 7, work-life 5, topical 2 (advance tax 15 Dec, year-end "Wrapped"). 4 carousels at 20:30 IST. Trend structures (4): POV, They-don't-know, overheard dialogue, starter pack. "Jason Duval method" dropped as stale. No meme-template posts (posts/assets is empty).
+- 2026-12-02: Experiments (~20%): option-Greeks-as-people carousel, "Wrapped" year-end carousel, a Hinglish "Dalal Street kahavatein" carousel. Lint note: the red-line regex matches the Hinglish word "aap", so write "tum" instead.
+- 2026-12-02: Chart template: notes on adjacent points overlap; keep notes at least 2 points apart.
 - 2026-11-28 (week-2 plan, 5-11 Dec): Still no usable data: 2 posts live, all metrics 0, 0 followers (insights likely not yet pulled). Treating everything as a weak signal; keeping the full pillar/format mix, no cadence change (stay at 4/day).
 - 2026-11-28: Mix for 5-11 Dec: exam-pain 9, market-humbling 7, jargon 5, work-life 5, topical 2 (wedding season, advance tax 15 Dec). 4 carousels at 20:30 IST. Experiments (~20%): "expiry day characters" and "Excel errors as colleagues" carousels, a "mock scores" terminal.
 - 2026-11-28: Terminal template titles clip beyond ~24 chars with the "| LIVE" suffix; keep them short.

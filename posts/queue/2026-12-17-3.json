@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-17-3",
+  "tags": {
+    "pillar": "market-humbling",
+    "format": "chart",
+    "lang": "hinglish"
+  },
+  "scheduled_utc": "2026-12-17T15:00:00Z",
+  "slides": [
+    {
+      "template": "chart",
+      "title": "Trader se 'long-term investor' tak",
+      "points": [
+        100,
+        115,
+        130,
+        110,
+        90,
+        70,
+        65,
+        72
+      ],
+      "notes": [
+        {
+          "i": 2,
+          "text": "Pehla profit: 'Main toh genius hoon'"
+        },
+        {
+          "i": 4,
+          "text": "Correction: 'Long term ke liye hai'"
+        },
+        {
+          "i": 7,
+          "text": "'Break-even pe nikal jaunga'"
+        }
+      ],
+      "up": false,
+      "xlabel": "Time ->"
+    }
+  ],
+  "caption": "Rebranding losses as investing. Tag a long-term investor.",
+  "hashtags": [
+    "#stockmarketindia",
+    "#dalalstreet",
+    "#tradingmemes",
+    "#investing",
+    "#financememes",
+    "#nifty50"
+  ]
+}

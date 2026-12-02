@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-15-3",
+  "tags": {
+    "pillar": "exam-pain",
+    "format": "carousel",
+    "lang": "english",
+    "trend": "starter-pack"
+  },
+  "scheduled_utc": "2026-12-15T15:00:00Z",
+  "slides": [
+    {
+      "template": "quote",
+      "text": "CFA candidate starter pack",
+      "source": "swipe ->"
+    },
+    {
+      "template": "tweet",
+      "text": "A formula sheet, laminated in three colours."
+    },
+    {
+      "template": "tweet",
+      "text": "'I'll start tomorrow', said every day since August."
+    },
+    {
+      "template": "tweet",
+      "text": "One approved calculator, treated like a pet."
+    },
+    {
+      "template": "tweet",
+      "text": "A relative who thinks it's the same as CA."
+    },
+    {
+      "template": "tweet",
+      "text": "Reading 12, for the sixth time, as if it's new."
+    }
+  ],
+  "caption": "Missing anything from the starter pack? Comment it.",
+  "hashtags": [
+    "#cfa",
+    "#cfalevel1",
+    "#cfalevel2",
+    "#cfalevel3",
+    "#financememes",
+    "#studymemes"
+  ]
+}
