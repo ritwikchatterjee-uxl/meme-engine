@@ -13,7 +13,7 @@ Usage: python scripts/publish.py            # publish due posts
        python scripts/publish.py --id X --no-publish   # build + upload + wait for FINISHED, but don't publish
 """
 import json, os, sys, time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import requests
 
@@ -26,8 +26,9 @@ ROOT = Path(__file__).resolve().parent.parent
 CFG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 API = f"{CFG['graph_host']}/{CFG['graph_version']}"
 MAX_PER_RUN = 1
-MIN_GAP_HOURS = 1.5    # slots are 2h apart; 1.5 absorbs cron/processing lag but still stops a backlog flood
-STALE_HOURS = 4        # posts this late are skipped; the weekly run reschedules them
+MIN_GAP_HOURS = 1.0    # slots are >= 2h apart; 1h stops a backlog flood without pushing a late post's neighbour back
+STALE_HOURS = 4        # posts this late are moved to the next free catch-up slot (see reschedule_stale)
+CATCHUP_UTC = (5, 0)   # 10:30 IST: kept free by the weekly plan, used only for missed posts
 MAX_ATTEMPTS = 3       # after this many failures a post moves to posts/failed/
 
 
@@ -120,6 +121,30 @@ def publish(spec, uid, dry=False):
     return call("POST", f"{uid}/media_publish", creation_id=c)["id"]
 
 
+def reschedule_stale(now, write=True):
+    """Move posts more than STALE_HOURS late to the next free 10:30 IST slot instead of dropping them.
+    Records the original slot in missed_utc so the health check and the weekly run can report it."""
+    specs = [(p, json.loads(p.read_text(encoding="utf-8"))) for p in sorted((ROOT / "posts" / "queue").glob("*.json"))]
+    taken = {s["scheduled_utc"] for _, s in specs}
+    moved = []
+    for p, spec in sorted(specs, key=lambda x: x[1]["scheduled_utc"]):
+        when = datetime.fromisoformat(spec["scheduled_utc"].replace("Z", "+00:00"))
+        if (now - when).total_seconds() <= STALE_HOURS * 3600:
+            continue
+        day = now.replace(hour=CATCHUP_UTC[0], minute=CATCHUP_UTC[1], second=0, microsecond=0)
+        while day <= now + timedelta(minutes=10) or day.strftime("%Y-%m-%dT%H:%M:%SZ") in taken:
+            day += timedelta(days=1)
+        new = day.strftime("%Y-%m-%dT%H:%M:%SZ")
+        taken.add(new)
+        spec.setdefault("missed_utc", spec["scheduled_utc"])
+        spec["scheduled_utc"] = new
+        print("rescheduled missed", spec["id"], spec["missed_utc"], "->", new, flush=True)
+        if write:
+            p.write_text(json.dumps(spec, indent=2, ensure_ascii=False), encoding="utf-8")
+        moved.append(spec["id"])
+    return moved
+
+
 def main():
     args = sys.argv[1:]
     if "--reel-test" in args:
@@ -133,6 +158,8 @@ def main():
         sys.exit(f"no spec {want}")
     forced = args[args.index("--id") + 1] if "--id" in args else None
     now = datetime.now(timezone.utc)
+    if not forced:
+        reschedule_stale(now, write="--dry-run" not in args)
     queue = []
     for p in sorted((ROOT / "posts" / "queue").glob("*.json")):
         spec = json.loads(p.read_text(encoding="utf-8"))
@@ -142,8 +169,7 @@ def main():
                 queue.append((p, spec))
         elif when <= now:
             if (now - when).total_seconds() > STALE_HOURS * 3600:
-                print("skip stale", spec["id"], "(weekly run will reschedule)")
-                continue
+                continue  # only in --dry-run, where reschedule_stale doesn't write
             queue.append((p, spec))
     queue.sort(key=lambda x: x[1]["scheduled_utc"])
     if not queue:
