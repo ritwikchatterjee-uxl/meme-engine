@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-13-4",
+  "tags": {
+    "pillar": "jargon-as-life",
+    "format": "terminal",
+    "lang": "hinglish"
+  },
+  "scheduled_utc": "2026-12-13T17:00:00Z",
+  "slides": [
+    {
+      "template": "terminal",
+      "title": "Group Chat  |  LIVE",
+      "rows": [
+        {
+          "name": "Unread messages",
+          "value": "Hostel group: 400+",
+          "chg": 400.0
+        },
+        {
+          "name": "Mute button usage",
+          "value": "All-time high",
+          "chg": 85.0
+        },
+        {
+          "name": "My actual replies",
+          "value": "Illiquid",
+          "chg": -90.0
+        },
+        {
+          "name": "Memes forwarded",
+          "value": "Bull run",
+          "chg": 30.0
+        }
+      ],
+      "footer": "Analyst note: volume is high, price discovery is zero."
+    }
+  ],
+  "caption": "Tag the group chat you muted but still check.",
+  "hashtags": [
+    "#financememes",
+    "#hostellife",
+    "#collegelife",
+    "#studentlife",
+    "#memes"
+  ]
+}

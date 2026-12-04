@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-16-3",
+  "tags": {
+    "pillar": "jargon-as-life",
+    "format": "carousel",
+    "lang": "english"
+  },
+  "scheduled_utc": "2026-12-16T15:00:00Z",
+  "slides": [
+    {
+      "template": "quote",
+      "text": "Option Greeks, as people in your life",
+      "source": "swipe ->"
+    },
+    {
+      "template": "tweet",
+      "text": "Delta: the friend whose mood moves 1:1 with the Nifty."
+    },
+    {
+      "template": "tweet",
+      "text": "Gamma: the relative whose opinion on your career changes fast, and fastest near result day."
+    },
+    {
+      "template": "tweet",
+      "text": "Theta: your free time. Decays daily, fastest in the last week."
+    },
+    {
+      "template": "tweet",
+      "text": "Vega: your dad, every time a news anchor raises their voice."
+    }
+  ],
+  "caption": "Which Greek is your family? Comment it.",
+  "hashtags": [
+    "#optionsgreeks",
+    "#derivatives",
+    "#cfa",
+    "#frm",
+    "#financememes",
+    "#fando"
+  ]
+}

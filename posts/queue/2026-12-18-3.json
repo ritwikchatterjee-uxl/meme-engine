@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-18-3",
+  "tags": {
+    "pillar": "topical",
+    "format": "carousel",
+    "lang": "english"
+  },
+  "scheduled_utc": "2026-12-18T15:00:00Z",
+  "slides": [
+    {
+      "template": "quote",
+      "text": "My 2026, but it's a Wrapped for my finances",
+      "source": "swipe ->"
+    },
+    {
+      "template": "tweet",
+      "text": "Top asset: chai. Return: +100% emotional support, -100% savings."
+    },
+    {
+      "template": "tweet",
+      "text": "Most repeated search: 'Is this a good time to enter?' (412 times)."
+    },
+    {
+      "template": "tweet",
+      "text": "Top genre: buy-the-dip. You're in the top 0.1% of people who bought it too early."
+    },
+    {
+      "template": "tweet",
+      "text": "Biggest holding: regret. Weight: 38%. Diversified, at least."
+    }
+  ],
+  "caption": "Share your Wrapped. Tag a friend who needs one.",
+  "hashtags": [
+    "#yearend",
+    "#2026wrapped",
+    "#stockmarketindia",
+    "#investing",
+    "#financememes",
+    "#personalfinance"
+  ]
+}

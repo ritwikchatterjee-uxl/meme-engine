@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-12-3",
+  "tags": {
+    "pillar": "exam-pain",
+    "format": "carousel",
+    "lang": "hinglish"
+  },
+  "scheduled_utc": "2026-12-12T15:00:00Z",
+  "slides": [
+    {
+      "template": "quote",
+      "text": "Every study group, as financial instruments",
+      "source": "swipe ->"
+    },
+    {
+      "template": "tweet",
+      "text": "The topper: G-Sec. Risk-free, boring, and every other member is benchmarked against it."
+    },
+    {
+      "template": "tweet",
+      "text": "The 'notes bhej do' guy: a free call option. Unlimited upside, never pays the premium."
+    },
+    {
+      "template": "tweet",
+      "text": "The 3-days-before starter: a leveraged position. Looks insane. One good outcome from legend status."
+    },
+    {
+      "template": "tweet",
+      "text": "The silent member: a dormant demat account. Balance unknown. Wakes up only on result day."
+    }
+  ],
+  "caption": "Which one are you? Comment your instrument.",
+  "hashtags": [
+    "#castudents",
+    "#cfa",
+    "#frm",
+    "#studygroup",
+    "#financememes",
+    "#financestudents",
+    "#cainter"
+  ]
+}

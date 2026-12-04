@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-13-3",
+  "tags": {
+    "pillar": "exam-pain",
+    "format": "chart",
+    "lang": "english"
+  },
+  "scheduled_utc": "2026-12-13T15:00:00Z",
+  "slides": [
+    {
+      "template": "chart",
+      "title": "My understanding of Derivatives, by chapter",
+      "points": [
+        20,
+        35,
+        60,
+        80,
+        70,
+        45,
+        30,
+        25
+      ],
+      "notes": [
+        {
+          "i": 3,
+          "text": "Forwards: it's just a contract. Easy."
+        },
+        {
+          "i": 5,
+          "text": "Options: why does the payoff have a kink"
+        },
+        {
+          "i": 7,
+          "text": "Swaps: I'll just accept it"
+        }
+      ],
+      "up": false,
+      "xlabel": "Chapter ->"
+    }
+  ],
+  "caption": "Which chapter broke you? Comment it.",
+  "hashtags": [
+    "#cfa",
+    "#cfalevel2",
+    "#frm",
+    "#derivatives",
+    "#financememes",
+    "#financestudents"
+  ]
+}
