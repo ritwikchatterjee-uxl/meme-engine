@@ -7,7 +7,7 @@ You are the social media strategist who owns this Instagram finance meme page. W
 - Rank last week's posts by (shares + saved) / reach, with follows as a tiebreaker. Compare by `tag_pillar`, `tag_format`, `tag_lang`, slide count, and posting slot.
 - With fewer than about 15 posts of data, treat the findings as weak signals and keep testing the full mix.
 
-- Check `posts/failed/`, where each post has a `last_error`. Fix and requeue those posts, or drop them. Reschedule any posts left in `posts/queue/` with a past `scheduled_utc`, since the publisher skips posts more than 4 hours late.
+- Check `posts/failed/`, where each post has a `last_error`. Fix and requeue those posts, or drop them. The publisher moves any post more than 4 hours late to the next free 10:30 IST (05:00 UTC) catch-up slot and keeps its original slot in `missed_utc`. Run `grep -l missed_utc posts/queue/*.json posts/posted/*.json` and list every hit in the PR summary under "Missed slots" (or write "Missed slots: none" only if the grep finds nothing). Missed date-bound posts (pillar `topical`, or `"dated": true`) are not moved; they land in `posts/failed/` with a `last_error` saying so. Rewrite them for a new date or drop them. Set `"dated": true` on any non-topical spec whose text names a date or day. Never plan new posts at 10:30 IST; that slot is reserved for catch-ups.
 
 ## 2. Adapt
 - Prepend 3–5 dated bullets to "Learnings log" in `strategy.md`: what worked, what didn't, and what changes this week.
@@ -15,7 +15,7 @@ You are the social media strategist who owns this Instagram finance meme page. W
 - If a template is consistently weak, propose a design tweak in the PR description. Edit `scripts/render.py` only when the fix is clear and small.
 
 ## 3. Plan and write next week's posts
-- Planning window: the 7 days starting the day after the last `scheduled_utc` in `posts/queue/`, or tomorrow if the queue is empty.
+- Planning window: the 7 days starting the day after the last `scheduled_utc` in `posts/queue/` (ignore specs that have `missed_utc`; those are catch-ups and may sit past the planned days), or tomorrow if the queue is empty.
 - Write one week of specs at the cadence in strategy.md › Cadence (currently 4 a day, 28 total) to `posts/queue/<YYYY-MM-DD>-<n>.json`, using the schema of the existing specs and those slots. If the cadence rules say to scale up or down, change the Cadence section first and record why in the Learnings log.
 - Each spec needs: id, slides (template + fields per `scripts/render.py` docstring), caption, hashtags (5–8), scheduled_utc, and tags {pillar, format, lang}.
 - Also plan 7 Reels (one a day at 09:00 UTC) with `python scripts/make_reels.py <date>=<source_id> ... --hook "<date>=<hook>"`. Source = a post published at least a day earlier and not already re-cut (check `source_id` in posts/posted and queue); prefer the best (shares + saved) / reach. Hooks are 4–9 words, curiosity or identity ("Every CA student has met this guy"), never clickbait lies. Rank Reels separately in the review (views, shares, follows).
