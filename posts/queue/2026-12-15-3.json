@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-15-3",
+  "tags": {
+    "pillar": "work-life",
+    "format": "terminal",
+    "lang": "english"
+  },
+  "scheduled_utc": "2026-12-15T15:00:00Z",
+  "slides": [
+    {
+      "template": "terminal",
+      "title": "Appraisal  |  LIVE",
+      "rows": [
+        {
+          "name": "Self-rating",
+          "value": "5/5 (Exceeds expectations)",
+          "chg": 25.0
+        },
+        {
+          "name": "Manager's rating",
+          "value": "3/5 (Meets, barely)",
+          "chg": -40.0
+        },
+        {
+          "name": "Hike",
+          "value": "Below inflation",
+          "chg": -8.0
+        },
+        {
+          "name": "Bonus",
+          "value": "Under review since Q2",
+          "chg": 0.0
+        }
+      ],
+      "footer": "Analyst note: market conditions remain 'challenging'."
+    }
+  ],
+  "caption": "Appraisal season is a market where only the employer sets the price. Tag a colleague.",
+  "hashtags": [
+    "#analystlife",
+    "#corporatelife",
+    "#appraisal",
+    "#financememes",
+    "#bankinglife",
+    "#officehumor"
+  ]
+}

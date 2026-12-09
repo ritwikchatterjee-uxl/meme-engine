@@ -52,6 +52,7 @@ Borrow a trend's *structure* when it helps reach, and rebuild it with our own te
 ## Reels posted by hand (added 2026-12-01)
 The owner posts 1-2 Reels a week by hand, adding trending audio in the Instagram app. Do not re-cut the sources below. The pipeline doesn't track these Reels.
 - Fri Dec 4: source 2026-12-03-t. Mon Dec 7: source 2026-12-06-t.
+- Week after next (Dec 21-27): sources 2026-12-04-3 (ceteris paribus quote) and 2026-12-07-2 (FRM VaR tweet). Do not re-cut these.
 - Each weekly run picks 2 published, not-yet-re-cut sources for the week after next, adds them here, and lists hooks and captions in the PR. The videos are built afterwards, on the owner's PC.
 
 ## Captions and hashtags
@@ -76,6 +77,10 @@ The owner posts 1-2 Reels a week by hand, adding trending audio in the Instagram
 - Never use auto-follow, auto-like, auto-comment, auto-DM, or follow/unfollow. They get accounts banned.
 
 ## Learnings log (the weekly agent appends here; newest first)
+- 2026-12-09 (week-3 plan, 12-18 Dec): Data (37 posts, 6 days): feed posts reach 0-3 each (0 saves, 0 shares), so no pillar/format/language signal; account followers rose with Reel reach. Reels reach 48-148 (views 65-212), ~100x feed posts; only 2 shares total (Reels 11-29-r, 12-01-r, both ~1 share). Reel reach is trending down (148 -> 98 -> 48 on 12-08), so watch it.
+- 2026-12-09: Followers 8 -> 37 over 12-02..12-09 (+29), mostly after Reels; follows can't be attributed per post. Keep 1 Reel a day. Feed stays 4/day (scale rule needs 2 weeks with bottom-quartile reach >=50% of median; not met, median is ~1).
+- 2026-12-09: Publisher lag problem: cron runs late (07:00 UTC posts went out at ~10:55 UTC), the 1.5h min-gap pushes later slots behind, and the 17:00 UTC post is skipped as stale (>4h) on some days. 11 feed posts and 3 Reels went stale in the queue; rescheduled the 11 feed posts into 12-18 Dec and dropped the 3 stale Reels (re-planned with new sources) plus the 12-03-t "Jason Duval" versus (trend goes stale ~12-12). If skips continue, consider 3/day or a more frequent publish cron.
+- 2026-12-09: Mix for 12-18 Dec (28 feed): exam-pain 9, work-life 7, market-humbling 6, jargon-as-life 5, topical 1 (advance-tax day, 15 Dec; topical is low because no other dated event fits, and CFA/FRM Nov results dates are unconfirmed). 4 carousels at 20:30 IST. Experiments (~20%): purchasing-power chart, appraisal terminal, SIP-emotion chart, L1-vs-L3 versus, three new carousels (CFA study group, Papa's investment advice, audit characters).
 - 2026-11-28 (week-2 plan, 5-11 Dec): Still no usable data: 2 posts live, all metrics 0, 0 followers (insights likely not yet pulled). Treating everything as a weak signal; keeping the full pillar/format mix, no cadence change (stay at 4/day).
 - 2026-11-28: Mix for 5-11 Dec: exam-pain 9, market-humbling 7, jargon 5, work-life 5, topical 2 (wedding season, advance tax 15 Dec). 4 carousels at 20:30 IST. Experiments (~20%): "expiry day characters" and "Excel errors as colleagues" carousels, a "mock scores" terminal.
 - 2026-11-28: Terminal template titles clip beyond ~24 chars with the "| LIVE" suffix; keep them short.

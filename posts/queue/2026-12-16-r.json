@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-16-r",
+  "kind": "reel",
+  "source_id": "2026-12-02-1",
+  "scheduled_utc": "2026-12-16T09:00:00Z",
+  "slides": [
+    {
+      "template": "quote",
+      "text": "My relationships have negative convexity: limited upside, unlimited downside.",
+      "source": "Every FRM candidate"
+    }
+  ],
+  "caption": "Explain your love life using one finance term. Go.",
+  "hashtags": [
+    "#frm",
+    "#cfa",
+    "#financememes",
+    "#riskmanagement",
+    "#financestudents"
+  ],
+  "tags": {
+    "pillar": "jargon-as-life",
+    "format": "reel",
+    "lang": "english"
+  },
+  "reel_hook": "Finance students' love life, explained"
+}

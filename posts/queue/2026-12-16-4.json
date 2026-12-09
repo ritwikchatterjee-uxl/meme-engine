@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-16-4",
+  "tags": {
+    "pillar": "market-humbling",
+    "format": "chart",
+    "lang": "hinglish"
+  },
+  "scheduled_utc": "2026-12-16T17:00:00Z",
+  "slides": [
+    {
+      "template": "chart",
+      "title": "SIP investor ka mood",
+      "points": [
+        60,
+        62,
+        58,
+        45,
+        30,
+        28,
+        38,
+        52
+      ],
+      "up": true,
+      "notes": [
+        {
+          "i": 1,
+          "text": "Month 1: SIP shuru"
+        },
+        {
+          "i": 4,
+          "text": "Market -10%: 'Units sasta mil rahe hain'"
+        },
+        {
+          "i": 7,
+          "text": "Still SIP-ing. Calm."
+        }
+      ],
+      "xlabel": "Months ->"
+    }
+  ],
+  "caption": "Rupee cost averaging ka asli test: dip pe SIP band na karna. Tag your SIP-stoic friend.",
+  "hashtags": [
+    "#sip",
+    "#mutualfunds",
+    "#stockmarketindia",
+    "#financememes",
+    "#investingindia",
+    "#dalalstreet"
+  ]
+}

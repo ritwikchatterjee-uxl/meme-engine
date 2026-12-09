@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-13-3",
+  "tags": {
+    "pillar": "exam-pain",
+    "format": "carousel",
+    "lang": "english"
+  },
+  "scheduled_utc": "2026-12-13T15:00:00Z",
+  "slides": [
+    {
+      "template": "quote",
+      "text": "Every CFA study group has these 5 people",
+      "source": "swipe ->"
+    },
+    {
+      "template": "tweet",
+      "text": "The one who finished the whole curriculum in July and still says 'I'm not ready.'"
+    },
+    {
+      "template": "tweet",
+      "text": "The one who's on Ethics, Reading 1, and has been 'starting fresh on Monday' since September."
+    },
+    {
+      "template": "tweet",
+      "text": "The one who joins the call only to ask if a formula sheet is allowed.\n\n(It is not.)"
+    },
+    {
+      "template": "tweet",
+      "text": "The one nobody has heard from since the mock results."
+    }
+  ],
+  "caption": "Which one are you? Tag your study group.",
+  "hashtags": [
+    "#cfa",
+    "#cfalevel1",
+    "#cfalevel2",
+    "#cfamemes",
+    "#financestudents",
+    "#studygroup",
+    "#financememes"
+  ]
+}

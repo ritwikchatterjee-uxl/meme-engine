@@ -1,0 +1,49 @@
+{
+  "id": "2026-12-12-3",
+  "tags": {
+    "pillar": "jargon-as-life",
+    "format": "chart",
+    "lang": "hinglish"
+  },
+  "scheduled_utc": "2026-12-12T15:00:00Z",
+  "slides": [
+    {
+      "template": "chart",
+      "title": "Purchasing power of ₹500",
+      "points": [
+        100,
+        82,
+        66,
+        50,
+        36,
+        24,
+        15
+      ],
+      "up": false,
+      "notes": [
+        {
+          "i": 0,
+          "text": "Poora family dinner"
+        },
+        {
+          "i": 3,
+          "text": "Dinner for two"
+        },
+        {
+          "i": 6,
+          "text": "Parking + chai"
+        }
+      ],
+      "xlabel": "Years of inflation ->"
+    }
+  ],
+  "caption": "Inflation ek silent tax hai. Ab silent bhi nahi raha. Tag someone who still says 'pehle toh ₹500 mein sab mil jaata tha'.",
+  "hashtags": [
+    "#inflation",
+    "#economicsmemes",
+    "#financememes",
+    "#indianeconomy",
+    "#personalfinance",
+    "#desimemes"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-13-r",
+  "kind": "reel",
+  "source_id": "2026-12-06-1",
+  "scheduled_utc": "2026-12-13T09:00:00Z",
+  "slides": [
+    {
+      "template": "quote",
+      "text": "Sunday 6 PM is when the weekend's entire gain gets marked to market in one go.",
+      "source": "Mark-to-Market, Weekend Edition"
+    }
+  ],
+  "caption": "Sunday scaries, but make it fair value.",
+  "hashtags": [
+    "#sundayscaries",
+    "#financememes",
+    "#financestudents",
+    "#economicsmemes",
+    "#corporatelife"
+  ],
+  "tags": {
+    "pillar": "jargon-as-life",
+    "format": "reel",
+    "lang": "english"
+  },
+  "reel_hook": "Sunday 6 PM hits different"
+}
