@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-18-3",
+  "tags": {
+    "pillar": "work-life",
+    "format": "carousel",
+    "lang": "hinglish"
+  },
+  "scheduled_utc": "2026-12-18T15:00:00Z",
+  "slides": [
+    {
+      "template": "quote",
+      "text": "Audit season ke 4 characters",
+      "source": "swipe ->"
+    },
+    {
+      "template": "tweet",
+      "text": "Client ka accountant: 'Sir, documents kal pakka mil jayenge.'\n\n(Kal ka matlab: next audit.)"
+    },
+    {
+      "template": "tweet",
+      "text": "Senior: 'Sampling toh theek hai.'\n\nSample mein sabse messy voucher: bilkul pehla."
+    },
+    {
+      "template": "tweet",
+      "text": "Article: 'Sir, ticking complete.'\nSenior: 'Tie-out kisne kiya?'\nArticle: 'Wo alag hota hai?'"
+    },
+    {
+      "template": "tweet",
+      "text": "Partner: *sign karne se pehle 5 second dekhta hai.*\n\n5 mahine ka kaam. 5 second ka review."
+    }
+  ],
+  "caption": "Audit season survivor? Tag your team.",
+  "hashtags": [
+    "#audit",
+    "#articleship",
+    "#castudents",
+    "#cafinal",
+    "#accountingmemes",
+    "#financememes"
+  ]
+}

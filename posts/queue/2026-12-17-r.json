@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-17-r",
+  "kind": "reel",
+  "source_id": "2026-11-29-1",
+  "scheduled_utc": "2026-12-17T09:00:00Z",
+  "slides": [
+    {
+      "template": "tweet",
+      "text": "CFA Level 1 pass rate: ~40%\nMy confidence: 100%\nMy preparation: statistically insignificant at every level of confidence"
+    }
+  ],
+  "caption": "Reject the null hypothesis that I studied. Tag your study partner.",
+  "hashtags": [
+    "#cfa",
+    "#cfalevel1",
+    "#frm",
+    "#castudents",
+    "#financememes",
+    "#financestudents"
+  ],
+  "tags": {
+    "pillar": "exam-pain",
+    "format": "reel",
+    "lang": "english"
+  },
+  "reel_hook": "CFA prep: expectation vs reality"
+}

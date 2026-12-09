@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-16-3",
+  "tags": {
+    "pillar": "jargon-as-life",
+    "format": "carousel",
+    "lang": "hinglish"
+  },
+  "scheduled_utc": "2026-12-16T15:00:00Z",
+  "slides": [
+    {
+      "template": "quote",
+      "text": "Papa ke investment advice, risk-adjusted",
+      "source": "swipe ->"
+    },
+    {
+      "template": "tweet",
+      "text": "Gold: 'Sona kabhi nahi girta.'\n\nGold in 2013: 'Hold my chain.'"
+    },
+    {
+      "template": "tweet",
+      "text": "Zameen: 'Plot le lo, bas rate badhega.'\n\nLiquidity: tab dekhenge jab beti ki shaadi karni hogi."
+    },
+    {
+      "template": "tweet",
+      "text": "Endowment policy: 'Insurance bhi, investment bhi.'\n\nIRR kya hai? 'Chhodo beta, agent ne bataya hai sab achha hai.'"
+    },
+    {
+      "template": "tweet",
+      "text": "Mutual fund SIP: 'Jua hai beta.'\n\nSame Papa, ek hafte baad: 'WhatsApp group mein ek tip aayi hai.'"
+    }
+  ],
+  "caption": "Papa ka sabse risky advice kaun sa tha? Comment mein batao.",
+  "hashtags": [
+    "#indianfamily",
+    "#desimemes",
+    "#financememes",
+    "#personalfinance",
+    "#stockmarketindia",
+    "#economicsmemes"
+  ]
+}

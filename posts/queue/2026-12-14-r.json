@@ -1,0 +1,49 @@
+{
+  "id": "2026-12-14-r",
+  "kind": "reel",
+  "source_id": "2026-12-07-1",
+  "scheduled_utc": "2026-12-14T09:00:00Z",
+  "slides": [
+    {
+      "template": "terminal",
+      "title": "Monday Morning  |  LIVE",
+      "rows": [
+        {
+          "name": "Motivation",
+          "value": "Gap down at open",
+          "chg": -12.0
+        },
+        {
+          "name": "Coffee consumption",
+          "value": "Record volume",
+          "chg": 85.0
+        },
+        {
+          "name": "Unread emails",
+          "value": "Open interest rising",
+          "chg": 300.0
+        },
+        {
+          "name": "Will to open Excel",
+          "value": "Illiquid",
+          "chg": -40.0
+        }
+      ],
+      "footer": "Circuit breaker triggered at 9:15 AM. Trading resumes after chai."
+    }
+  ],
+  "caption": "Monday ka circuit breaker. Tag your desk neighbour.",
+  "hashtags": [
+    "#mondaymotivation",
+    "#corporatelife",
+    "#analystlife",
+    "#financememes",
+    "#excel"
+  ],
+  "tags": {
+    "pillar": "work-life",
+    "format": "reel",
+    "lang": "english"
+  },
+  "reel_hook": "Every Monday morning, live"
+}

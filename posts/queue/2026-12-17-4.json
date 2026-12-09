@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-17-4",
+  "tags": {
+    "pillar": "exam-pain",
+    "format": "terminal",
+    "lang": "hinglish"
+  },
+  "scheduled_utc": "2026-12-17T17:00:00Z",
+  "slides": [
+    {
+      "template": "terminal",
+      "title": "Exam Eve  |  LIVE",
+      "rows": [
+        {
+          "name": "Syllabus covered",
+          "value": "61% (revised from 80%)",
+          "chg": -19.0
+        },
+        {
+          "name": "Chai consumed",
+          "value": "7 cups, limit up",
+          "chg": 25.0
+        },
+        {
+          "name": "Sleep",
+          "value": "Trading suspended",
+          "chg": -100.0
+        },
+        {
+          "name": "Confidence",
+          "value": "Fake it till you pass",
+          "chg": 9.0
+        }
+      ],
+      "footer": "Analyst note: short squeeze on time imminent."
+    }
+  ],
+  "caption": "Exam se ek raat pehle ka market. Tag your last-night warrior.",
+  "hashtags": [
+    "#examseason",
+    "#cfa",
+    "#frm",
+    "#castudents",
+    "#financememes",
+    "#studentlife"
+  ]
+}
